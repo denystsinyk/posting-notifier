@@ -7754,6 +7754,30 @@
       "https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005"
     ]
   },
+  "paypal::engineer intern mobile": {
+    "company": "\ud83d\udd25 PayPal",
+    "notified_at": "2026-11-29T02:50:45.695701+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Mobile Engineer Intern",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583",
+    "urls": [
+      "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583"
+    ]
+  },
+  "paypal::engineer intern software": {
+    "company": "\ud83d\udd25 PayPal",
+    "notified_at": "2026-11-29T02:50:45.695701+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
+    "urls": [
+      "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586"
+    ]
+  },
   "pebl::devsecops intern": {
     "company": "Pebl",
     "notified_at": "2026-11-19T17:58:43.179828+00:00",
