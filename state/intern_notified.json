@@ -1,4 +1,28 @@
 {
+  "abb::ai business engineering intern systems": {
+    "company": "ABB",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "AI Engineering Intern - Business Systems",
+    "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
+    "urls": [
+      "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714"
+    ]
+  },
+  "abb::ai engineering erp intern": {
+    "company": "ABB",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "AI Engineering ERP Intern",
+    "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
+    "urls": [
+      "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711"
+    ]
+  },
   "abridge::intern member of staff technical": {
     "company": "Abridge",
     "notified_at": "2026-11-19T00:58:20.979712+00:00",
@@ -129,6 +153,18 @@
     "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910306002",
     "urls": [
       "https://job-boards.greenhouse.io/addepar1/jobs/8910306002"
+    ]
+  },
+  "adobe::acquisition adobe ai com growth intern manager product": {
+    "company": "Adobe",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "2027 Intern - Product Manager, Adobe.com (AI Acquisition Growth)",
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
+    "urls": [
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408"
     ]
   },
   "advanceautoparts::data intern science": {
@@ -1048,6 +1084,30 @@
       "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship---Software-Quality-Assurance_J-00354562"
     ]
   },
+  "asml::efficiency engineer intern operational": {
+    "company": "ASML",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Operational Efficiency Engineer Intern",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669",
+    "urls": [
+      "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669"
+    ]
+  },
+  "asml::engineer firmware internship": {
+    "company": "Asml",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Internship-Firmware Engineer",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390",
+    "urls": [
+      "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390"
+    ]
+  },
   "asml::engineer in internship mod software test": {
     "company": "ASML",
     "notified_at": "2026-11-22T21:33:35.761832+00:00",
@@ -1086,14 +1146,14 @@
   },
   "asml::engineer internship software": {
     "company": "Asml",
-    "notified_at": "2026-11-26T03:57:48.956248+00:00",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
     "sources": [
       "ApplyGuy/2027-Internships"
     ],
     "title": "Internship - Software Engineer",
-    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00357859",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214",
     "urls": [
-      "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00357859"
+      "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214"
     ]
   },
   "atalanta::engineer intern software": {
@@ -1800,6 +1860,30 @@
     "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Software-Development-Engineer-I_R70275",
     "urls": [
       "https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Software-Development-Engineer-I_R70275"
+    ]
+  },
+  "blueorigin::internship management mba product summer terawave": {
+    "company": "Blueorigin",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Summer 2027 TeraWave Product Management Internship - MBA",
+    "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200",
+    "urls": [
+      "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200"
+    ]
+  },
+  "bmo::4 co engineer internship months op software winter": {
+    "company": "Bmo",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Software Engineer, Winter 2027 (Co-op/Internship) -4 months",
+    "url": "https://bmo.wd3.myworkdayjobs.com/privileged/job/San-Ramon-CA-USA/Software-Engineer--Winter-2027--Co-op-Internship---4-months_R260031974",
+    "urls": [
+      "https://bmo.wd3.myworkdayjobs.com/privileged/job/San-Ramon-CA-USA/Software-Engineer--Winter-2027--Co-op-Internship---4-months_R260031974"
     ]
   },
   "bmo::analyst co database op": {
@@ -3685,15 +3769,27 @@
     ]
   },
   "enfos::engineer intern software summer": {
-    "company": "ENFOS",
-    "notified_at": "2026-11-25T12:17:51.536339+00:00",
+    "company": "ENFOS, Inc.",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
     "sources": [
       "ApplyGuy/2027-Internships"
     ],
     "title": "Software Engineer Intern (Summer 2027)",
-    "url": "https://job-boards.greenhouse.io/enfos/jobs/4469165009",
+    "url": "https://apply.workable.com/j/CA15908E0A",
     "urls": [
-      "https://job-boards.greenhouse.io/enfos/jobs/4469165009"
+      "https://apply.workable.com/j/CA15908E0A"
+    ]
+  },
+  "engelhart::agentic ai intern platform": {
+    "company": "Engelhart",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "AI & Agentic Platform Intern",
+    "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429849",
+    "urls": [
+      "https://job-boards.greenhouse.io/engelhart/jobs/8429849"
     ]
   },
   "engen::analyst data engineer intern undergraduate": {
@@ -4100,6 +4196,18 @@
     "urls": [
       "https://careers.formlabs.com/job/8400855/apply/?gh_jid=8400855",
       "https://go.vansh.nyc/1DS?s=y"
+    ]
+  },
+  "formlabs::business engineer intern systems": {
+    "company": "Formlabs",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Business Systems Engineer Intern",
+    "url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
+    "urls": [
+      "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896"
     ]
   },
   "formularyfinancial::engineering intern software": {
@@ -4720,6 +4828,18 @@
     "urls": [
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260943",
       "https://go.vansh.nyc/1BZ?s=y"
+    ]
+  },
+  "gnw::engineering intern software": {
+    "company": "Gnw",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Software Engineering Intern",
+    "url": "https://gnw.wd1.myworkdayjobs.com/gnw/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367-1",
+    "urls": [
+      "https://gnw.wd1.myworkdayjobs.com/gnw/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367-1"
     ]
   },
   "goldmansachs::analyst intern multiple summer teams": {
@@ -5810,6 +5930,18 @@
       "https://jobs.ashbyhq.com/instil/b1be07e8-60de-432c-82ff-6ffb220ce563/application?embed=true"
     ]
   },
+  "insulet::august intern june management product": {
+    "company": "Insulet",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Intern, Product Management: June - August 2027 (Hybrid)",
+    "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170",
+    "urls": [
+      "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170"
+    ]
+  },
   "insulet::co embedded engineering january june op software test": {
     "company": "Insulet",
     "notified_at": "2026-11-27T23:14:54.332645+00:00",
@@ -5893,6 +6025,18 @@
     "url": "https://jobs.smartrecruiters.com/Intuitive/744000164381059",
     "urls": [
       "https://jobs.smartrecruiters.com/Intuitive/744000164381059"
+    ]
+  },
+  "intuitivesurgical::engineer intern software": {
+    "company": "Intuitive Surgical",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
+    "urls": [
+      "https://jobs.smartrecruiters.com/Intuitive/744000164668929"
     ]
   },
   "invitationhomes::engineering intern software": {
@@ -6473,12 +6617,28 @@
     "company": "Leidos",
     "notified_at": "2026-12-01T16:27:48.648208+00:00",
     "sources": [
+      "ApplyGuy/2027-Internships",
       "SimplifyJobs/Summer2027-Internships"
     ],
     "title": "Software Engineering & AI Intern",
     "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220",
     "urls": [
-      "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220"
+      "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220",
+      "https://leidos.wd5.myworkdayjobs.com/external/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220"
+    ]
+  },
+  "leidos::aviation engineer intern software": {
+    "company": "Leidos",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships",
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Aviation Software Engineer Intern",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1",
+    "urls": [
+      "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1",
+      "https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1"
     ]
   },
   "leidos::cybersecurity intern": {
@@ -6587,6 +6747,18 @@
     "url": "https://go.vansh.nyc/1DL?s=y",
     "urls": [
       "https://go.vansh.nyc/1DL?s=y"
+    ]
+  },
+  "lnw::engineering intern software": {
+    "company": "Lnw",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Intern Software Engineering",
+    "url": "https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982",
+    "urls": [
+      "https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982"
     ]
   },
   "lockheedmartin::engineer focus fpga intern security": {
@@ -7271,6 +7443,18 @@
       "https://jobs.mcdonalds.com/job/Chicago-Global-Tech-Infrastructure-&-Operations-Intern-IL-60607/1449562300/?ats=successfactors"
     ]
   },
+  "mckesson::engineer intern software summer": {
+    "company": "Mckesson",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://mckesson.wd3.myworkdayjobs.com/external_careers/job/USA-CO-Longmont/Software-Engineer-Intern---Summer-2027_JR0152742",
+    "urls": [
+      "https://mckesson.wd3.myworkdayjobs.com/external_careers/job/USA-CO-Longmont/Software-Engineer-Intern---Summer-2027_JR0152742"
+    ]
+  },
   "medpace::clinical intelligence intern": {
     "company": "Medpace",
     "notified_at": "2026-11-26T22:49:14.293460+00:00",
@@ -7792,6 +7976,31 @@
     "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "urls": [
       "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148"
+    ]
+  },
+  "moloco::engineer intern learning machine s summer u": {
+    "company": "Moloco",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
+    "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+    "urls": [
+      "https://job-boards.greenhouse.io/moloco/jobs/8220103003"
+    ]
+  },
+  "moloco::engineer intern software": {
+    "company": "Moloco",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships",
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
+    "urls": [
+      "https://job-boards.greenhouse.io/moloco/jobs/8220100003"
     ]
   },
   "momsmeals::analytics data intern": {
@@ -8583,6 +8792,18 @@
       "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332"
     ]
   },
+  "nvidia::deep engineer intern learning software": {
+    "company": "\ud83d\udd25 NVIDIA",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Deep Learning Software Engineer Intern",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+    "urls": [
+      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1"
+    ]
+  },
   "nvidia::developer intern technology": {
     "company": "NVIDIA",
     "notified_at": "2026-11-28T04:52:54.993331+00:00",
@@ -8804,6 +9025,18 @@
     "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009",
     "urls": [
       "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009"
+    ]
+  },
+  "pae::dod engineering intern skillbridge software": {
+    "company": "Pae",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "DOD SkillBridge Intern - Software Engineering",
+    "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161",
+    "urls": [
+      "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161"
     ]
   },
   "panerabread::ai analytics data intern science": {
@@ -9048,6 +9281,18 @@
       "https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101"
     ]
   },
+  "pricewaterhousecooperspwc::and data engineering intern local salt state tax": {
+    "company": "PricewaterhouseCoopers (PwC)",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "State and Local Tax Intern - Salt - Data Engineering",
+    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD",
+    "urls": [
+      "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD"
+    ]
+  },
   "pricewaterhousecooperspwc::delivery engineering experience innovation intern software tax tide": {
     "company": "PricewaterhouseCoopers (PwC)",
     "notified_at": "2026-11-27T04:48:50.890915+00:00",
@@ -9070,6 +9315,30 @@
     "url": "https://go.vansh.nyc/1Bh?s=y",
     "urls": [
       "https://go.vansh.nyc/1Bh?s=y"
+    ]
+  },
+  "proofpoint::agentic engineering intern security software": {
+    "company": "Proofpoint",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Software Engineering Intern, Agentic Security",
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072",
+    "urls": [
+      "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072"
+    ]
+  },
+  "proofpoint::engineer intern software": {
+    "company": "Proofpoint",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069",
+    "urls": [
+      "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069"
     ]
   },
   "prospectequities::backend developer frontend intern": {
@@ -9331,6 +9600,18 @@
       "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044"
     ]
   },
+  "racetrac::intern retail technologies": {
+    "company": "RaceTrac",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Retail Technologies Intern",
+    "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046",
+    "urls": [
+      "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046"
+    ]
+  },
   "raft::devops engineering intern summer": {
     "company": "Raft",
     "notified_at": "2026-11-14T21:07:51.847050+00:00",
@@ -9367,6 +9648,18 @@
     "urls": [
       "https://go.vansh.nyc/1EU?s=y",
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324"
+    ]
+  },
+  "ralliant::architecture intern software": {
+    "company": "Ralliant",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Architecture Intern",
+    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150",
+    "urls": [
+      "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150"
     ]
   },
   "ralliant::design engineer intern software": {
@@ -9589,6 +9882,18 @@
     "url": "https://go.vansh.nyc/1ET?s=y",
     "urls": [
       "https://go.vansh.nyc/1ET?s=y"
+    ]
+  },
+  "renishaw::experience intern work": {
+    "company": "Renishaw",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Work Experience Intern",
+    "url": "https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513",
+    "urls": [
+      "https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513"
     ]
   },
   "revvity::engineering imaging in intern software vivo": {
@@ -9910,6 +10215,18 @@
     "url": "https://go.vansh.nyc/1vu?s=y",
     "urls": [
       "https://go.vansh.nyc/1vu?s=y"
+    ]
+  },
+  "rtx::co engineering fall op software summer": {
+    "company": "RTX",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Software Engineering Co-op (Summer /Fall 2027)",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Co-op--Summer--Fall-2027-_01879739",
+    "urls": [
+      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Co-op--Summer--Fall-2027-_01879739"
     ]
   },
   "rtx::co engineering op software": {
@@ -10823,6 +11140,18 @@
       "https://jobs.ashbyhq.com/shield/f96617c2-a120-4b3b-844d-790fcda42503"
     ]
   },
+  "shield::6342 engineering hardware intern software summer test": {
+    "company": "Shield",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
+    "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
+    "urls": [
+      "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29"
+    ]
+  },
   "shield::automation intern software test": {
     "company": "Shield",
     "notified_at": "2026-11-25T02:56:29.282304+00:00",
@@ -11050,27 +11379,25 @@
   },
   "signetjewelers::commerce digital engineer intern software": {
     "company": "Signet Jewelers",
-    "notified_at": "2026-11-28T04:52:54.993331+00:00",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
     "sources": [
-      "vanshb03/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships"
     ],
-    "title": "Software Engineer Intern, Digital Commerce",
-    "url": "https://go.vansh.nyc/1LW?s=y",
+    "title": "Software Engineer Intern - Digital Commerce",
+    "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703",
     "urls": [
-      "https://go.vansh.nyc/1LW?s=y"
+      "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703"
     ]
   },
   "signetjewelers::commerce digital engineering intern software": {
     "company": "Signetjewelers",
-    "notified_at": "2026-11-26T03:57:48.956248+00:00",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships",
-      "vanshb03/Summer2027-Internships"
+      "ApplyGuy/2027-Internships"
     ],
     "title": "Software Engineering Intern- Digital Commerce",
     "url": "https://signetjewelers.wd1.myworkdayjobs.com/signetcorporatecareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703",
     "urls": [
-      "https://go.vansh.nyc/1K8?s=y",
       "https://signetjewelers.wd1.myworkdayjobs.com/signetcorporatecareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703"
     ]
   },
@@ -11112,6 +11439,20 @@
     "url": "https://go.vansh.nyc/1EE?s=y",
     "urls": [
       "https://go.vansh.nyc/1EE?s=y"
+    ]
+  },
+  "simonsfoundation::engineer intern software": {
+    "company": "Simons Foundation",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships",
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210",
+    "urls": [
+      "https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210",
+      "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
     ]
   },
   "skhynixmemorysolutionsamerica::embedded engineer intern software": {
@@ -11364,6 +11705,18 @@
       "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83"
     ]
   },
+  "spglobal::design index intern summer": {
+    "company": "S&P Global",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Summer Intern - Index Design",
+    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2",
+    "urls": [
+      "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2"
+    ]
+  },
   "spglobal::engineer intern learning machine": {
     "company": "S&P Global",
     "notified_at": "2026-11-18T09:46:59.688006+00:00",
@@ -11590,6 +11943,18 @@
     "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234",
     "urls": [
       "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234"
+    ]
+  },
+  "statestreet::engineer internship jan june software": {
+    "company": "Statestreet",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Software Engineer Internship - Full-time (Jan - June 2027)",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732",
+    "urls": [
+      "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732"
     ]
   },
   "statestreet::engineering intern internship jan june software": {
@@ -11929,6 +12294,19 @@
       "https://go.vansh.nyc/1Gy?s=y"
     ]
   },
+  "tensordyne::embedded intern software system": {
+    "company": "Tensordyne",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships",
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "System Software / Embedded Intern",
+    "url": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002",
+    "urls": [
+      "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002"
+    ]
+  },
   "texasinstruments::developer end front intern marketing web": {
     "company": "Texas Instruments",
     "notified_at": "2026-11-28T21:34:48.271002+00:00",
@@ -12011,6 +12389,18 @@
     "url": "https://go.vansh.nyc/1Bx?s=y",
     "urls": [
       "https://go.vansh.nyc/1Bx?s=y"
+    ]
+  },
+  "tmobile::chain engineering internship reliability site summer supply technology": {
+    "company": "Tmobile",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368",
+    "urls": [
+      "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368"
     ]
   },
   "tmobile::database engineering intern platform reliability site sre": {
@@ -12331,14 +12721,14 @@
   },
   "trimble::intern management product": {
     "company": "Trimble",
-    "notified_at": "2026-11-25T21:55:05.153423+00:00",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
     "sources": [
       "ApplyGuy/2027-Internships"
     ],
     "title": "Product Management Intern",
-    "url": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R57675-1",
+    "url": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
     "urls": [
-      "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R57675-1"
+      "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58296"
     ]
   },
   "truveta::engineering intern software winter": {
@@ -12589,6 +12979,18 @@
       "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163377969"
     ]
   },
+  "veradigm::intern management payerpath product": {
+    "company": "Veradigm",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Product Management Intern - Payerpath",
+    "url": "https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252",
+    "urls": [
+      "https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252"
+    ]
+  },
   "verisk::ai data intern science": {
     "company": "Verisk",
     "notified_at": "2026-11-13T17:31:54.611609+00:00",
@@ -12626,6 +13028,18 @@
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620",
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621",
       "https://go.vansh.nyc/1DF?s=y"
+    ]
+  },
+  "vertiv::engineering intern placement software student": {
+    "company": "Vertiv",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineering Placement Student Intern",
+    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865",
+    "urls": [
+      "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865"
     ]
   },
   "viasat::embedded engineer government intern software": {
@@ -12778,16 +13192,14 @@
     ]
   },
   "waters::development engineer intern it platform software": {
-    "company": "Waters",
-    "notified_at": "2026-11-27T23:14:54.332645+00:00",
+    "company": "Waters Corporation",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships",
-      "speedyapply/2027-SWE-College-Jobs"
+      "ApplyGuy/2027-Internships"
     ],
     "title": "IT Intern - Software Development Platform Engineer",
     "url": "https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job",
     "urls": [
-      "https://uscareers-waters.icims.com/jobs/30388/2026-30388/job",
       "https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job"
     ]
   },
@@ -12813,6 +13225,18 @@
     "url": "https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1",
     "urls": [
       "https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1"
+    ]
+  },
+  "wegmans::assistant end front manager trainee": {
+    "company": "Wegmans",
+    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Assistant Front End Manager Trainee",
+    "url": "https://wegmans.wd1.myworkdayjobs.com/wegmans/job/Woodmore/Assistant-Front-End-Manager-Trainee_R0306853",
+    "urls": [
+      "https://wegmans.wd1.myworkdayjobs.com/wegmans/job/Woodmore/Assistant-Front-End-Manager-Trainee_R0306853"
     ]
   },
   "wepclinical::ai intern it transformation": {
