@@ -3673,12 +3673,14 @@
     "company": "Crane Co.",
     "notified_at": "2026-12-05T01:13:35.775764+00:00",
     "sources": [
-      "SimplifyJobs/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
     ],
     "title": "Software Engineer Intern",
     "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
     "urls": [
-      "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
+      "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
+      "https://go.vansh.nyc/1Tp?s=y"
     ]
   },
   "cranecompany::engineering intern software": {
@@ -4163,6 +4165,18 @@
     "url": "https://go.vansh.nyc/1Ib?s=y",
     "urls": [
       "https://go.vansh.nyc/1Ib?s=y"
+    ]
+  },
+  "draper::intelligence intern machine": {
+    "company": "Draper",
+    "notified_at": "2026-12-06T08:34:02.461467+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Machine Intelligence Intern",
+    "url": "https://go.vansh.nyc/1To?s=y",
+    "urls": [
+      "https://go.vansh.nyc/1To?s=y"
     ]
   },
   "drivewealth::ai analytics associate consulting intern people program": {
@@ -10401,6 +10415,18 @@
       "https://go.vansh.nyc/1vS?s=y"
     ]
   },
+  "parsons::data intern science": {
+    "company": "Parsons",
+    "notified_at": "2026-12-06T08:34:02.461467+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/1Tm?s=y",
+    "urls": [
+      "https://go.vansh.nyc/1Tm?s=y"
+    ]
+  },
   "pason::datahub developer intern software": {
     "company": "Pason Systems",
     "notified_at": "2026-11-21T04:10:18.165681+00:00",
@@ -14907,11 +14933,13 @@
     "notified_at": "2026-12-05T01:13:35.775764+00:00",
     "sources": [
       "ApplyGuy/2027-Internships",
-      "SimplifyJobs/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
     ],
     "title": "Application Developer Intern",
     "url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447",
     "urls": [
+      "https://go.vansh.nyc/1Tj?s=y",
       "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447",
       "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersexternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447"
     ]
