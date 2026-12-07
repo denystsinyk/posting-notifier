@@ -1987,6 +1987,30 @@
       "https://go.vansh.nyc/1BJ?s=y"
     ]
   },
+  "blackdiamond::analyst data intern": {
+    "company": "Black Diamond Group",
+    "notified_at": "2026-12-07T07:17:40.643712+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Data Analyst Intern",
+    "url": "https://go.vansh.nyc/1TI?s=y",
+    "urls": [
+      "https://go.vansh.nyc/1TI?s=y"
+    ]
+  },
+  "blackdiamond::engineer intern software": {
+    "company": "Black Diamond Group",
+    "notified_at": "2026-12-07T07:17:40.643712+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1TN?s=y",
+    "urls": [
+      "https://go.vansh.nyc/1TN?s=y"
+    ]
+  },
   "blacksmith::engineering intern software": {
     "company": "Blacksmith",
     "notified_at": "2026-12-01T00:15:24.638210+00:00",
@@ -3502,6 +3526,30 @@
     "urls": [
       "https://go.vansh.nyc/1AN?s=y",
       "https://jobs.ashbyhq.com/clera/42992916-9ca1-48ca-9378-f4a13ea3733d"
+    ]
+  },
+  "clydecompanies::business enterprise intern solutions": {
+    "company": "Clyde Companies",
+    "notified_at": "2026-12-07T07:17:40.643712+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Enterprise Business Solutions Intern",
+    "url": "https://go.vansh.nyc/1TM?s=y",
+    "urls": [
+      "https://go.vansh.nyc/1TM?s=y"
+    ]
+  },
+  "cme::analytics data intern": {
+    "company": "CME Group",
+    "notified_at": "2026-12-07T07:17:40.643712+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Data & Analytics Intern \ud83d\udec2",
+    "url": "https://go.vansh.nyc/1TO?s=y",
+    "urls": [
+      "https://go.vansh.nyc/1TO?s=y"
     ]
   },
   "cmu::development intern software stack": {
@@ -9520,11 +9568,13 @@
     "notified_at": "2026-12-05T01:13:35.775764+00:00",
     "sources": [
       "ApplyGuy/2027-Internships",
-      "SimplifyJobs/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
     ],
     "title": "Software Engineer Intern",
     "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3",
     "urls": [
+      "https://go.vansh.nyc/1TP?s=y",
       "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3"
     ]
   },
@@ -11895,6 +11945,18 @@
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052"
     ]
   },
+  "rtx::analytics and data diagnostics engine engineer intern summer": {
+    "company": "RTX",
+    "notified_at": "2026-12-07T07:17:40.643712+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Engine Diagnostics Analytics and Data Engineer \u2013 Intern Summer 2027 - Onsite/Remote",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
+    "urls": [
+      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654"
+    ]
+  },
   "rtx::co engineer op part software": {
     "company": "RTX",
     "notified_at": "2026-12-03T16:46:39.182477+00:00",
@@ -12130,6 +12192,18 @@
     "url": "https://go.vansh.nyc/1Hj?s=y",
     "urls": [
       "https://go.vansh.nyc/1Hj?s=y"
+    ]
+  },
+  "saab::co engineering op systems": {
+    "company": "Saab",
+    "notified_at": "2026-12-07T07:17:40.643712+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Systems Engineering Co-op",
+    "url": "https://go.vansh.nyc/1TL?s=y",
+    "urls": [
+      "https://go.vansh.nyc/1TL?s=y"
     ]
   },
   "salesforce::intern management product summer": {
@@ -15464,7 +15538,7 @@
   },
   "wegmans::assistant end front manager trainee": {
     "company": "Wegmans",
-    "notified_at": "2026-12-02T14:03:12.754704+00:00",
+    "notified_at": "2026-12-07T07:17:40.643712+00:00",
     "sources": [
       "ApplyGuy/2027-Internships"
     ],
