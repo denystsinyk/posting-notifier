@@ -1069,18 +1069,6 @@
       "https://go.vansh.nyc/1LT?s=y"
     ]
   },
-  "analogdevices::device engineering healthcare integration intern medical software": {
-    "company": "Analog Devices",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Engineering Intern, Medical Device & Healthcare Integration",
-    "url": "https://go.vansh.nyc/1AV?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1AV?s=y"
-    ]
-  },
   "analogdevices::embedded engineer intern software": {
     "company": "Analog Devices",
     "notified_at": "2026-11-25T21:55:05.153423+00:00",
@@ -2161,6 +2149,45 @@
       "https://go.vansh.nyc/1N1?s=y"
     ]
   },
+  "bankofmontreal::co developer intern junior mainframe op": {
+    "company": "Bank of Montreal",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Junior Mainframe Developer Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620",
+    "urls": [
+      "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620"
+    ]
+  },
+  "bankofmontreal::co developer intern junior op software": {
+    "company": "Bank of Montreal",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Junior Software Developer Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562",
+    "urls": [
+      "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562",
+      "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565"
+    ]
+  },
+  "bankofmontreal::co developer intern op software": {
+    "company": "Bank of Montreal",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Developer Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568",
+    "urls": [
+      "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
+      "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568",
+      "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597"
+    ]
+  },
   "barclays::analyst intern markets quantitative": {
     "company": "Barclays",
     "notified_at": "2026-11-28T04:52:54.993331+00:00",
@@ -2465,44 +2492,6 @@
     "url": "https://go.vansh.nyc/1Kn?s=y",
     "urls": [
       "https://go.vansh.nyc/1Kn?s=y"
-    ]
-  },
-  "birdseyesecuritysolutions::ai intern systems": {
-    "company": "Birdseye Security Solutions",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "AI Systems Intern",
-    "url": "https://go.vansh.nyc/1B7?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1AX?s=y",
-      "https://go.vansh.nyc/1B7?s=y"
-    ]
-  },
-  "birdseyesecuritysolutions::computer intern vision": {
-    "company": "Birdseye Security Solutions",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Computer Vision Intern",
-    "url": "https://go.vansh.nyc/1B8?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1AY?s=y",
-      "https://go.vansh.nyc/1B8?s=y"
-    ]
-  },
-  "birdseyesecuritysolutions::developer intern software": {
-    "company": "Birdseye Security Solutions",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Developer Intern",
-    "url": "https://go.vansh.nyc/1AZ?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1AZ?s=y"
     ]
   },
   "bissell::ai automation intern": {
@@ -4201,6 +4190,18 @@
       "https://go.vansh.nyc/1YJ?s=y"
     ]
   },
+  "clario::engineer intern software": {
+    "company": "Clario",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/23x?s=y",
+    "urls": [
+      "https://go.vansh.nyc/23x?s=y"
+    ]
+  },
   "clearinghouse::access and identity intern management": {
     "company": "The Clearing House",
     "notified_at": "2026-12-11T17:42:11.893261+00:00",
@@ -4314,20 +4315,6 @@
     "url": "https://go.vansh.nyc/1Lw?s=y",
     "urls": [
       "https://go.vansh.nyc/1Lw?s=y"
-    ]
-  },
-  "clera::engineering intern software stack": {
-    "company": "Clera",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "ApplyGuy/2027-Internships",
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Full-Stack Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1AN?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1AN?s=y",
-      "https://jobs.ashbyhq.com/clera/42992916-9ca1-48ca-9378-f4a13ea3733d"
     ]
   },
   "clydecompanies::business enterprise intern solutions": {
@@ -6059,19 +6046,6 @@
       "https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741"
     ]
   },
-  "fiserv::cybersecurity intern technology": {
-    "company": "Fiserv",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Technology Intern, Cybersecurity",
-    "url": "https://go.vansh.nyc/1AS?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1AS?s=y",
-      "https://go.vansh.nyc/1AT?s=y"
-    ]
-  },
   "footlocker::automation genai intern": {
     "company": "Foot Locker",
     "notified_at": "2026-12-15T16:56:25.590314+00:00",
@@ -7422,6 +7396,18 @@
       "https://go.vansh.nyc/1RH?s=y"
     ]
   },
+  "greenlancer::engineer intern internship software summer": {
+    "company": "GreenLancer",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern - Summer 2027 Internship",
+    "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+    "urls": [
+      "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
+    ]
+  },
   "greenlancerenergy::engineer intern internship software summer": {
     "company": "GreenLancer Energy, Inc.",
     "notified_at": "2026-12-10T08:04:47.266635+00:00",
@@ -7710,30 +7696,6 @@
       "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer-Intern_1213625"
     ]
   },
-  "hexarmor::engineer intern software": {
-    "company": "HexArmor",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1AQ?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1AQ?s=y"
-    ]
-  },
-  "hexarmor::engineering intern software": {
-    "company": "HexArmor",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "ApplyGuy/2027-Internships"
-    ],
-    "title": "Software Engineering Intern",
-    "url": "https://job-boards.greenhouse.io/hexarmor/jobs/8206200003",
-    "urls": [
-      "https://job-boards.greenhouse.io/hexarmor/jobs/8206200003"
-    ]
-  },
   "hiebing::agent ai developer intern": {
     "company": "Hiebing",
     "notified_at": "2026-11-25T12:17:51.536339+00:00",
@@ -7961,6 +7923,30 @@
     "url": "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803",
     "urls": [
       "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803"
+    ]
+  },
+  "hp::engineer intern personal systems": {
+    "company": "HP Inc.",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Personal Systems Engineer Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1",
+    "urls": [
+      "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1"
+    ]
+  },
+  "hp::engineering intern personal systems": {
+    "company": "HP Inc.",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Personal Systems Engineering Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404",
+    "urls": [
+      "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404"
     ]
   },
   "hp::hp intern iq product security software": {
@@ -8328,18 +8314,6 @@
     "url": "https://go.vansh.nyc/1X5?s=y",
     "urls": [
       "https://go.vansh.nyc/1X5?s=y"
-    ]
-  },
-  "idahonationallaboratory::analysis charging data electric intern vehicle": {
-    "company": "Idaho National Laboratory",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Electric Vehicle Charging Data Analysis Intern",
-    "url": "https://go.vansh.nyc/1B6?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1B6?s=y"
     ]
   },
   "idahonationallaboratory::api code development engineering for intern java neutronics software": {
@@ -10058,18 +10032,6 @@
       "https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1"
     ]
   },
-  "leidos::cybersecurity intern": {
-    "company": "Leidos",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Cybersecurity Intern \ud83c\uddfa\ud83c\uddf8",
-    "url": "https://go.vansh.nyc/1AO?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1AO?s=y"
-    ]
-  },
   "leidos::data engineer intern": {
     "company": "Leidos",
     "notified_at": "2026-12-09T04:34:02.226434+00:00",
@@ -10671,18 +10633,6 @@
     "urls": [
       "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239814004",
       "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239818004"
-    ]
-  },
-  "lumentum::analytics data intern science": {
-    "company": "Lumentum",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Data Science & Analytics Intern",
-    "url": "https://go.vansh.nyc/1AP?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1AP?s=y"
     ]
   },
   "lumentum::developer intern management office program support sw": {
@@ -12381,6 +12331,42 @@
       "https://job-boards.greenhouse.io/nerostechnologies/jobs/5278981007"
     ]
   },
+  "netapp::analyst data intern": {
+    "company": "NetApp",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Data Analyst Intern",
+    "url": "https://go.vansh.nyc/23w?s=y",
+    "urls": [
+      "https://go.vansh.nyc/23w?s=y"
+    ]
+  },
+  "netapp::cloud engineer intern software": {
+    "company": "NetApp",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern - Cloud",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors",
+    "urls": [
+      "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors"
+    ]
+  },
+  "netapp::engineer intern software systems": {
+    "company": "NetApp",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern - Systems",
+    "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors",
+    "urls": [
+      "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors"
+    ]
+  },
   "netic::engineer intern software": {
     "company": "Netic",
     "notified_at": "2026-12-01T00:15:24.638210+00:00",
@@ -12836,6 +12822,18 @@
       "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334"
     ]
   },
+  "nvidia::ai developer intern physical relations": {
+    "company": "NVIDIA",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Developer Relations Intern, Physical AI",
+    "url": "https://go.vansh.nyc/23v?s=y",
+    "urls": [
+      "https://go.vansh.nyc/23v?s=y"
+    ]
+  },
   "nvidia::ai developer intern physical relations summer": {
     "company": "NVIDIA",
     "notified_at": "2026-12-16T07:53:25.687434+00:00",
@@ -13276,18 +13274,6 @@
     "url": "https://go.vansh.nyc/1S1?s=y",
     "urls": [
       "https://go.vansh.nyc/1S1?s=y"
-    ]
-  },
-  "pacificfusion::devops engineering hpc intern summer": {
-    "company": "Pacific Fusion",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "ApplyGuy/2027-Internships"
-    ],
-    "title": "Summer 2027 HPC/DevOps Engineering Intern",
-    "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009",
-    "urls": [
-      "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009"
     ]
   },
   "pae::dod engineering intern skillbridge software": {
@@ -14790,6 +14776,18 @@
       "https://go.vansh.nyc/22I?s=y"
     ]
   },
+  "rivian::ai autonomy engineer intern platform software": {
+    "company": "Rivian",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern - AI Platform, Autonomy",
+    "url": "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us",
+    "urls": [
+      "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us"
+    ]
+  },
   "rivian::ai autonomy engineering intern platform software": {
     "company": "Rivian",
     "notified_at": "2026-11-20T23:16:01.665526+00:00",
@@ -14852,16 +14850,28 @@
       "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160/application?embed=true"
     ]
   },
+  "rivianandvolkswagen::applications engineering infotainment intern mobile software": {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineering Intern - Applications, Infotainment & Mobile",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true",
+    "urls": [
+      "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true"
+    ]
+  },
   "rivianandvolkswagen::connected engineer intern software systems": {
     "company": "Rivian and Volkswagen Group Technologies",
-    "notified_at": "2026-12-03T16:46:39.182477+00:00",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
     "sources": [
       "SimplifyJobs/Summer2027-Internships"
     ],
     "title": "Software Engineer Intern - Connected Systems",
-    "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f/application?embed=true",
     "urls": [
-      "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true"
+      "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f/application?embed=true"
     ]
   },
   "rivianvwtech::connected december engineering intern june may software systems": {
@@ -17291,20 +17301,6 @@
     "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
     "urls": [
       "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"
-    ]
-  },
-  "sorosfundmanagement::and back dev intern middle office trading": {
-    "company": "Soros Fund Management",
-    "notified_at": "2026-11-17T10:14:51.645691+00:00",
-    "sources": [
-      "SimplifyJobs/Summer2027-Internships",
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Trading Intern - Middle and Back Office Dev",
-    "url": "https://job-boards.greenhouse.io/familyoffice/jobs/8202862003",
-    "urls": [
-      "https://go.vansh.nyc/1AR?s=y",
-      "https://job-boards.greenhouse.io/familyoffice/jobs/8202862003"
     ]
   },
   "southernfarmbureaulifeinsurance::applications development intern": {
@@ -20255,6 +20251,18 @@
     "url": "https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false",
     "urls": [
       "https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false"
+    ]
+  },
+  "westerndigital::engineering intern software": {
+    "company": "Western Digital",
+    "notified_at": "2026-12-17T13:59:13.894845+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975819",
+    "urls": [
+      "https://jobs.smartrecruiters.com/WesternDigital/744000160975819"
     ]
   },
   "westerndigital::engineering intern software spring": {
