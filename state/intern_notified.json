@@ -435,31 +435,6 @@
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80"
     ]
   },
-  "airbnb::engineer intern software": {
-    "company": "\ud83d\udd25 Airbnb",
-    "notified_at": "2026-11-18T09:46:59.688006+00:00",
-    "sources": [
-      "ApplyGuy/2027-Internships",
-      "SimplifyJobs/Summer2027-Internships"
-    ],
-    "title": "Software Engineer Intern",
-    "url": "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
-    "urls": [
-      "https://careers.airbnb.com/positions/8360478?gh_jid=8360478"
-    ]
-  },
-  "airbnb::engineering intern software": {
-    "company": "Airbnb",
-    "notified_at": "2026-11-18T09:46:59.688006+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1C6?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1C6?s=y"
-    ]
-  },
   "airbus::applications developer engineering internship long term": {
     "company": "Airbus",
     "notified_at": "2026-12-15T16:56:25.590314+00:00",
@@ -1317,18 +1292,6 @@
       "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a"
     ]
   },
-  "apexanalytix::devops intern management product summer": {
-    "company": "apexanalytix",
-    "notified_at": "2026-11-18T09:46:59.688006+00:00",
-    "sources": [
-      "ApplyGuy/2027-Internships"
-    ],
-    "title": "Product Management (DevOps) Intern - Summer 2027",
-    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164",
-    "urls": [
-      "https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164"
-    ]
-  },
   "apexanalytix::engineer intern platform software tooling": {
     "company": "APEX Analytix",
     "notified_at": "2026-11-23T22:50:23.217383+00:00",
@@ -1600,6 +1563,18 @@
     "urls": [
       "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors",
       "https://go.vansh.nyc/22D?s=y"
+    ]
+  },
+  "arup::consulting digital geospatial intern": {
+    "company": "Arup",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Geospatial Digital Consulting Intern",
+    "url": "https://go.vansh.nyc/24z?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24z?s=y"
     ]
   },
   "asana::engineer intern software": {
@@ -3895,6 +3870,18 @@
       "https://go.vansh.nyc/1DY?s=y"
     ]
   },
+  "centralizedsupplychainservices::data intern quality": {
+    "company": "Centralized Supply Chain Services",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Data Quality Intern",
+    "url": "https://go.vansh.nyc/24m?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24m?s=y"
+    ]
+  },
   "charlesschwab::engineering intern model only risk software southlake": {
     "company": "Charles Schwab",
     "notified_at": "2026-12-17T18:55:15.821876+00:00",
@@ -4719,16 +4706,192 @@
       "https://go.vansh.nyc/1Hq?s=y"
     ]
   },
+  "corsair::ai automation intern": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "AI & Automation Intern",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
+    "urls": [
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
+      "https://go.vansh.nyc/24x?s=y"
+    ]
+  },
+  "corsair::ai innovation intern": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "AI Innovation Intern",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
+    "urls": [
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
+      "https://go.vansh.nyc/24q?s=y"
+    ]
+  },
+  "corsair::analytics commerce data e intern": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "E-commerce Data Analytics Intern",
+    "url": "https://go.vansh.nyc/24o?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24o?s=y"
+    ]
+  },
+  "corsair::analytics data hr intern": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "HR Data Analytics Intern",
+    "url": "https://go.vansh.nyc/24y?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24y?s=y"
+    ]
+  },
+  "corsair::analytics intern systems": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Systems Analytics Intern",
+    "url": "https://go.vansh.nyc/24r?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24r?s=y"
+    ]
+  },
+  "corsair::automation engineer intern test": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Test Automation Engineer Intern",
+    "url": "https://go.vansh.nyc/24w?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24w?s=y"
+    ]
+  },
   "corsair::data intern scientist": {
     "company": "Corsair",
     "notified_at": "2026-12-18T07:53:58.852069+00:00",
     "sources": [
+      "SimplifyJobs/Summer2027-Internships",
       "vanshb03/Summer2027-Internships"
     ],
     "title": "Data Scientist Intern",
     "url": "https://go.vansh.nyc/24a?s=y",
     "urls": [
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063",
       "https://go.vansh.nyc/24a?s=y"
+    ]
+  },
+  "corsair::developer end front intern jr": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Jr. Front-End Developer Intern",
+    "url": "https://go.vansh.nyc/24p?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24p?s=y"
+    ]
+  },
+  "corsair::developer end front intern junior": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Junior Front-End Developer Intern",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042",
+    "urls": [
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042"
+    ]
+  },
+  "corsair::ecommerce engineering intern platform software": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Engineering: Ecommerce Platform Intern",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065",
+    "urls": [
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065",
+      "https://go.vansh.nyc/24t?s=y"
+    ]
+  },
+  "corsair::engineer intern platform software web": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern: Web Platform",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067",
+    "urls": [
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067"
+    ]
+  },
+  "corsair::engineer intern software": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069",
+    "urls": [
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069"
+    ]
+  },
+  "corsair::engineering intern platform software web": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Engineering Intern, Web Platform",
+    "url": "https://go.vansh.nyc/24u?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24u?s=y"
+    ]
+  },
+  "corsair::engineering intern reliability site": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Site Reliability Engineering Intern",
+    "url": "https://go.vansh.nyc/24s?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24s?s=y"
+    ]
+  },
+  "corsair::engineering intern software": {
+    "company": "Corsair",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/24v?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24v?s=y"
     ]
   },
   "coserv::engineer intern software": {
@@ -7196,6 +7359,18 @@
       "https://go.vansh.nyc/1RG?s=y"
     ]
   },
+  "globalpartners::data engineer intern": {
+    "company": "Global Partners",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Data Engineer Intern",
+    "url": "https://go.vansh.nyc/24A?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24A?s=y"
+    ]
+  },
   "gmfinancial::automation intern process robotic": {
     "company": "GM Financial",
     "notified_at": "2026-12-08T07:01:12.147011+00:00",
@@ -7206,6 +7381,18 @@
     "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394",
     "urls": [
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394"
+    ]
+  },
+  "gmfinancial::data engineer intern": {
+    "company": "GM Financial",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Data Engineer Intern",
+    "url": "https://go.vansh.nyc/24H?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24H?s=y"
     ]
   },
   "gnw::engineering intern software": {
@@ -8712,7 +8899,9 @@
     "url": "https://apply.workable.com/coldquanta/j/762CA7A812/apply",
     "urls": [
       "https://apply.workable.com/coldquanta/j/762CA7A812/apply",
-      "https://apply.workable.com/coldquanta/j/C9C9A6A200/apply"
+      "https://apply.workable.com/coldquanta/j/C9C9A6A200/apply",
+      "https://apply.workable.com/infleqtion/j/762CA7A812/apply",
+      "https://apply.workable.com/infleqtion/j/C9C9A6A200/apply"
     ]
   },
   "infleqtion::engineering intern software summer": {
@@ -9785,6 +9974,18 @@
       "https://go.vansh.nyc/1Y4?s=y"
     ]
   },
+  "kontoorbrands::data demand intern planning science": {
+    "company": "Kontoor Brands",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Data Science Intern, Demand Planning",
+    "url": "https://go.vansh.nyc/24B?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24B?s=y"
+    ]
+  },
   "kpmg::ai builder co intern op": {
     "company": "KPMG",
     "notified_at": "2026-12-01T00:15:24.638210+00:00",
@@ -9939,6 +10140,18 @@
     "url": "https://go.vansh.nyc/1Wb?s=y",
     "urls": [
       "https://go.vansh.nyc/1Wb?s=y"
+    ]
+  },
+  "lanterisspace::infrastructure intern v": {
+    "company": "Lanteris Space",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "V&V Infrastructure Intern \ud83c\uddfa\ud83c\uddf8",
+    "url": "https://go.vansh.nyc/24G?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24G?s=y"
     ]
   },
   "lawrencelivermorenationallaboratoryllnl::and critical cyber cybersecurity infrastructure intern undergraduate": {
@@ -11409,6 +11622,18 @@
       "https://go.vansh.nyc/1X4?s=y"
     ]
   },
+  "mercedesbenzinuk::developer intern software": {
+    "company": "Mercedes-Benz in the UK",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Developer Intern",
+    "url": "https://go.vansh.nyc/24J?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24J?s=y"
+    ]
+  },
   "mercury::engineer intern software": {
     "company": "Mercury",
     "notified_at": "2026-12-09T04:34:02.226434+00:00",
@@ -12637,18 +12862,6 @@
       "https://go.vansh.nyc/1Mj?s=y"
     ]
   },
-  "nightwing::intern researcher vulnerability": {
-    "company": "Nightwing",
-    "notified_at": "2026-11-18T09:46:59.688006+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Vulnerability Researcher Intern \ud83c\uddfa\ud83c\uddf8",
-    "url": "https://go.vansh.nyc/1C8?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1C8?s=y"
-    ]
-  },
   "nightwingintelligencesolutions::co developer intern op software": {
     "company": "Nightwing Intelligence Solutions",
     "notified_at": "2026-12-17T00:45:31.946174+00:00",
@@ -12893,6 +13106,30 @@
     "url": "https://go.vansh.nyc/1KT?s=y",
     "urls": [
       "https://go.vansh.nyc/1KT?s=y"
+    ]
+  },
+  "northropgrumman::digital engineering intern software": {
+    "company": "Northrop Grumman",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Digital Engineering Intern",
+    "url": "https://go.vansh.nyc/24F?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24F?s=y"
+    ]
+  },
+  "northropgrumman::embedded engineer intern software": {
+    "company": "Northrop Grumman",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://go.vansh.nyc/24E?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24E?s=y"
     ]
   },
   "northropgrumman::engineer intern software": {
@@ -13507,6 +13744,18 @@
     "url": "https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438",
     "urls": [
       "https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438"
+    ]
+  },
+  "parknationalbank::business intelligence intern": {
+    "company": "Park National Bank",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Business Intelligence Intern",
+    "url": "https://go.vansh.nyc/24n?s=y",
+    "urls": [
+      "https://go.vansh.nyc/24n?s=y"
     ]
   },
   "parsons::data intern science": {
@@ -15180,6 +15429,7 @@
     "company": "Rocket Companies",
     "notified_at": "2026-12-18T01:56:51.268430+00:00",
     "sources": [
+      "ApplyGuy/2027-Internships",
       "SimplifyJobs/Summer2027-Internships",
       "vanshb03/Summer2027-Internships"
     ],
@@ -16305,12 +16555,14 @@
     "company": "Schonfeld",
     "notified_at": "2026-12-17T22:40:19.042006+00:00",
     "sources": [
+      "ApplyGuy/2027-Internships",
       "vanshb03/Summer2027-Internships"
     ],
     "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/23W?s=y",
     "urls": [
-      "https://go.vansh.nyc/23W?s=y"
+      "https://go.vansh.nyc/23W?s=y",
+      "https://job-boards.greenhouse.io/schonfeld/jobs/8498389"
     ]
   },
   "schonfeld::intern quantitative research": {
@@ -17667,18 +17919,6 @@
       "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2"
     ]
   },
-  "spglobal::engineer intern learning machine": {
-    "company": "S&P Global",
-    "notified_at": "2026-11-18T09:46:59.688006+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Machine Learning Engineer Intern",
-    "url": "https://go.vansh.nyc/1C7?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1C7?s=y"
-    ]
-  },
   "sphereentertainment::associate intern operations student technology": {
     "company": "Sphere Entertainment Co.",
     "notified_at": "2026-12-11T01:49:25.504219+00:00",
@@ -17935,18 +18175,6 @@
     "url": "https://go.vansh.nyc/1NA?s=y",
     "urls": [
       "https://go.vansh.nyc/1NA?s=y"
-    ]
-  },
-  "statestreet::data intern scientist": {
-    "company": "State Street",
-    "notified_at": "2026-11-18T09:46:59.688006+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Data Scientist Intern",
-    "url": "https://go.vansh.nyc/1C1?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1C1?s=y"
     ]
   },
   "statestreet::development intern internship jan june stack": {
@@ -19635,11 +19863,13 @@
     "company": "Trimble",
     "notified_at": "2026-12-18T07:53:58.852069+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "vanshb03/Summer2027-Internships"
     ],
     "title": "Product Management Intern",
     "url": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1",
     "urls": [
+      "https://go.vansh.nyc/24C?s=y",
       "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1"
     ]
   },
@@ -20105,14 +20335,14 @@
   },
   "veolia::engineer intern manufacturing software": {
     "company": "Veolia",
-    "notified_at": "2026-12-08T07:01:12.147011+00:00",
+    "notified_at": "2026-12-18T14:42:24.714464+00:00",
     "sources": [
       "SimplifyJobs/Summer2027-Internships"
     ],
     "title": "Manufacturing Software Engineer Intern",
-    "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499",
+    "url": "https://jobs.smartrecruiters.com/Veolia/744000167701749",
     "urls": [
-      "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499"
+      "https://jobs.smartrecruiters.com/Veolia/744000167701749"
     ]
   },
   "veradigm::development intern software": {
