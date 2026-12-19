@@ -303,7 +303,7 @@
   },
   "aerospace::embedded engineering intern software": {
     "company": "Aerospace",
-    "notified_at": "2026-11-27T23:14:54.332645+00:00",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -977,7 +977,8 @@
     "company": "Ambiq Micro, Inc.",
     "notified_at": "2026-12-18T23:01:22.082880+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "MCU Software Security Summer Intern",
     "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
@@ -1328,7 +1329,8 @@
     "company": "Apex Technology, Inc.",
     "notified_at": "2026-12-19T02:27:52.039961+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineering (FPGA) Internship (Summer 2027)",
     "url": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064",
@@ -1434,6 +1436,18 @@
     "url": "https://go.vansh.nyc/1Fx?s=y",
     "urls": [
       "https://go.vansh.nyc/1Fx?s=y"
+    ]
+  },
+  "appliedvisionssoftwaredesignsolutions::embedded engineering intern systems": {
+    "company": "Applied Visions & Software Design Solutions",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Embedded Systems Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+    "url": "https://go.vansh.nyc/25U?s=y",
+    "urls": [
+      "https://go.vansh.nyc/25U?s=y"
     ]
   },
   "aptima::engineer intern software": {
@@ -1974,6 +1988,18 @@
     "url": "https://go.vansh.nyc/1XZ?s=y",
     "urls": [
       "https://go.vansh.nyc/1XZ?s=y"
+    ]
+  },
+  "atlasoil::ai intern projects": {
+    "company": "Atlas Oil",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "AI Projects Intern",
+    "url": "https://go.vansh.nyc/25X?s=y",
+    "urls": [
+      "https://go.vansh.nyc/25X?s=y"
     ]
   },
   "atoms::engineer intern software": {
@@ -2920,52 +2946,46 @@
       "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387"
     ]
   },
-  "boseallaboutme::co engineer op software": {
-    "company": "Boseallaboutme",
-    "notified_at": "2026-11-19T17:58:43.179828+00:00",
-    "sources": [
-      "ApplyGuy/2027-Internships"
-    ],
-    "title": "Software Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387",
-    "urls": [
-      "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387"
-    ]
-  },
   "bostondynamics::ai atlas intern logistics ml robotics software team": {
     "company": "Bostondynamics",
     "notified_at": "2026-12-18T23:01:22.082880+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Intern, AI/ML \u2014 Logistics Robotics, Atlas Team",
     "url": "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
     "urls": [
-      "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1"
+      "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
+      "https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1"
     ]
   },
   "bostondynamics::ai intern logistics ml robotics software stretch team": {
     "company": "Bostondynamics",
     "notified_at": "2026-12-18T23:01:22.082880+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Intern, AI/ML \u2014 Logistics Robotics, Stretch Team",
     "url": "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547",
     "urls": [
-      "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547"
+      "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547",
+      "https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547"
     ]
   },
   "bostondynamics::controls intern logistics robotics software stretch team": {
     "company": "Bostondynamics",
     "notified_at": "2026-12-18T23:01:22.082880+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Intern, Controls \u2014 Logistics Robotics, Stretch Team",
     "url": "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549",
     "urls": [
-      "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549"
+      "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549",
+      "https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549"
     ]
   },
   "bostondynamics::engineer intern multiple software teams": {
@@ -2985,12 +3005,14 @@
     "company": "Bostondynamics",
     "notified_at": "2026-12-18T23:01:22.082880+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Intern, General Software - Logistics Robotics, Stretch Team",
     "url": "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548",
     "urls": [
-      "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548"
+      "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548",
+      "https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548"
     ]
   },
   "bostondynamics::intern multiple software teams": {
@@ -4140,11 +4162,13 @@
     "company": "CIBC",
     "notified_at": "2026-12-18T23:01:22.082880+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "2027 Summer Intern - Software Engineering",
     "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1",
     "urls": [
+      "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1",
       "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1"
     ]
   },
@@ -4235,14 +4259,14 @@
   },
   "cisco::backend engineer intern software stack states united": {
     "company": "Cisco",
-    "notified_at": "2026-12-10T08:04:47.266635+00:00",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "speedyapply/2027-SWE-College-Jobs"
     ],
-    "title": "Software Engineer Full Stack Backend I (Intern) \u2013 United States",
-    "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710",
+    "title": "Software Engineer Full Stack / Backend I - Intern - United States",
+    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924",
     "urls": [
-      "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710"
+      "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924"
     ]
   },
   "cisco::co engineer firmware ii op states united": {
@@ -4462,9 +4486,11 @@
     "title": "Software Development Intern",
     "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Boise/Software-Development-Intern_R12192",
     "urls": [
+      "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Boise/Software-Development-Intern_R12098",
       "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Boise/Software-Development-Intern_R12192",
       "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12186",
-      "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12187"
+      "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12187",
+      "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12188"
     ]
   },
   "clera::engineer intern mobile product": {
@@ -4831,6 +4857,18 @@
     "urls": [
       "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
       "https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397"
+    ]
+  },
+  "corbion::data intern lab": {
+    "company": "Corbion",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Data Lab Intern",
+    "url": "https://go.vansh.nyc/25Y?s=y",
+    "urls": [
+      "https://go.vansh.nyc/25Y?s=y"
     ]
   },
   "corcepttherapeutics::biostatistics intern": {
@@ -5867,6 +5905,7 @@
     "notified_at": "2026-12-18T23:01:22.082880+00:00",
     "sources": [
       "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs",
       "vanshb03/Summer2027-Internships"
     ],
     "title": "Software Automation Test Intern",
@@ -6147,7 +6186,8 @@
     "company": "Evolv Technologies Inc.",
     "notified_at": "2026-12-18T23:01:22.082880+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Front-End Software Engineering Intern (Summer 27')",
     "url": "https://apply.workable.com/evolv-technology/j/164E81E772/",
@@ -8423,14 +8463,14 @@
   },
   "hp::connectivity engineering hp intern iq software": {
     "company": "HP",
-    "notified_at": "2026-12-14T05:27:16.564259+00:00",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineering Intern - Connectivity - HP IQ",
-    "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1",
+    "url": "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812",
     "urls": [
-      "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1"
+      "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812"
     ]
   },
   "hp::developer engineering hp intern iq product productivity software": {
@@ -9663,6 +9703,19 @@
       "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1"
     ]
   },
+  "invesco::engineering intern": {
+    "company": "Invesco",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Early Career Engineering Intern",
+    "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1",
+    "urls": [
+      "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341",
+      "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1"
+    ]
+  },
   "investure::engineer intern software": {
     "company": "Investure",
     "notified_at": "2026-12-18T19:30:10.631939+00:00",
@@ -9681,7 +9734,8 @@
     "company": "Investure",
     "notified_at": "2026-12-18T19:30:10.631939+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineer Intern Summer 2027",
     "url": "https://investure.bamboohr.com/careers/87",
@@ -10279,18 +10333,14 @@
   },
   "kla::analytics automation engineering intern software tooling": {
     "company": "KLA",
-    "notified_at": "2026-12-14T23:11:40.526026+00:00",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships",
       "speedyapply/2027-SWE-College-Jobs"
     ],
-    "title": "Software Engineering Intern \u2013 Tooling Analytics & Automation",
-    "url": "https://kla.wd1.myworkdayjobs.com/ur/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517",
+    "title": "Software Engineering Intern - Tooling Analytics & Automation",
+    "url": "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517",
     "urls": [
-      "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1",
-      "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517",
-      "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1",
-      "https://kla.wd1.myworkdayjobs.com/ur/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517"
+      "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517"
     ]
   },
   "kla::application engineer intern software": {
@@ -10714,20 +10764,6 @@
     "url": "https://go.vansh.nyc/1Xi?s=y",
     "urls": [
       "https://go.vansh.nyc/1Xi?s=y"
-    ]
-  },
-  "leidos::ai developer intern project software": {
-    "company": "Leidos",
-    "notified_at": "2026-11-19T17:58:43.179828+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs",
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Developer Intern, AI Project \ud83c\uddfa\ud83c\uddf8",
-    "url": "https://go.vansh.nyc/1CT?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1CT?s=y",
-      "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Colorado-Springs-CO/Software-Developer--AI-Project--Intern_R-00197294"
     ]
   },
   "leidos::ai engineering intern software": {
@@ -12324,11 +12360,13 @@
     "company": "Micron",
     "notified_at": "2026-12-19T02:27:52.039961+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Intern - SSD Firmware",
     "url": "https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/Intern---SSD-Firmware_JR120703",
     "urls": [
+      "https://micron.wd1.myworkdayjobs.com/en-US/external/job/San-Jose-CA/Intern---SSD-Firmware_JR120703",
       "https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/Intern---SSD-Firmware_JR120703"
     ]
   },
@@ -12515,6 +12553,19 @@
     "url": "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2",
     "urls": [
       "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2"
+    ]
+  },
+  "milwaukeebucks::developer digital intern platforms": {
+    "company": "Milwaukee Bucks",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Digital Platforms Developer Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730",
+    "urls": [
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=575730",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730"
     ]
   },
   "minitab::devops engineering intern software": {
@@ -12718,11 +12769,13 @@
     "company": "Moog",
     "notified_at": "2026-12-18T19:30:10.631939+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Intern, Design Engineering - Embedded Systems",
     "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
     "urls": [
+      "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
       "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086"
     ]
   },
@@ -13991,7 +14044,8 @@
     "urls": [
       "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1",
       "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987",
-      "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989"
+      "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989",
+      "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993"
     ]
   },
   "oclc::engineer intern software summer": {
@@ -14451,28 +14505,16 @@
       "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586"
     ]
   },
-  "pebl::devsecops intern": {
-    "company": "Pebl",
-    "notified_at": "2026-11-19T17:58:43.179828+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "DevSecOps Intern",
-    "url": "https://go.vansh.nyc/1CP?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1CP?s=y"
-    ]
-  },
   "penlink::intern software support": {
     "company": "Penlink",
-    "notified_at": "2026-12-13T14:48:57.360763+00:00",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Support Intern",
-    "url": "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675",
+    "url": "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675?jr_id=6b1a112d75b6738bbb62d3b9",
     "urls": [
-      "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675"
+      "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675?jr_id=6b1a112d75b6738bbb62d3b9"
     ]
   },
   "philadelphiagasworks::data engineering intern science services": {
@@ -14630,6 +14672,18 @@
     "url": "https://go.vansh.nyc/1DE?s=y",
     "urls": [
       "https://go.vansh.nyc/1DE?s=y"
+    ]
+  },
+  "pkfod::cybersecurity intern": {
+    "company": "PKFOD",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Cybersecurity Intern \ud83d\udec2",
+    "url": "https://go.vansh.nyc/25W?s=y",
+    "urls": [
+      "https://go.vansh.nyc/25W?s=y"
     ]
   },
   "plains::and cybersecurity intern risk": {
@@ -14967,12 +15021,14 @@
     "sources": [
       "ApplyGuy/2027-Internships",
       "SimplifyJobs/Summer2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs",
       "vanshb03/Summer2027-Internships"
     ],
     "title": "Software Engineer Intern",
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
     "urls": [
       "https://go.vansh.nyc/25N?s=y",
+      "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
       "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1"
     ]
   },
@@ -15321,18 +15377,6 @@
     "url": "https://go.vansh.nyc/1CW?s=y",
     "urls": [
       "https://go.vansh.nyc/1CW?s=y"
-    ]
-  },
-  "ramp::backend engineering intern software": {
-    "company": "Ramp",
-    "notified_at": "2026-11-19T17:58:43.179828+00:00",
-    "sources": [
-      "ApplyGuy/2027-Internships"
-    ],
-    "title": "Software Engineering Intern, Backend",
-    "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04",
-    "urls": [
-      "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04"
     ]
   },
   "raveaerospace::automation engineering intern software test": {
@@ -16545,18 +16589,6 @@
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1"
     ]
   },
-  "rtx::intern security software": {
-    "company": "RTX",
-    "notified_at": "2026-11-19T17:58:43.179828+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Security Intern \ud83c\uddfa\ud83c\uddf8",
-    "url": "https://go.vansh.nyc/1CS?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1CS?s=y"
-    ]
-  },
   "rubrikjobboard::engineering intern software": {
     "company": "Rubrik Job Board",
     "notified_at": "2026-12-18T23:01:22.082880+00:00",
@@ -16574,7 +16606,8 @@
     "notified_at": "2026-12-18T23:01:22.082880+00:00",
     "sources": [
       "ApplyGuy/2027-Internships",
-      "SimplifyJobs/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineering Intern, Summer 2027",
     "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
@@ -17195,32 +17228,6 @@
     "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
     "urls": [
       "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292"
-    ]
-  },
-  "scoutspace::ai computer engineer intern ml vision": {
-    "company": "Scout Space",
-    "notified_at": "2026-11-19T17:58:43.179828+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Computer Vision Engineer Intern, AI/ML",
-    "url": "https://go.vansh.nyc/1CQ?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1CQ?s=y"
-    ]
-  },
-  "scoutspace::embedded engineering firmware intern": {
-    "company": "Scout Space",
-    "notified_at": "2026-11-19T17:58:43.179828+00:00",
-    "sources": [
-      "ApplyGuy/2027-Internships",
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Embedded Firmware Engineering Intern",
-    "url": "https://job-boards.greenhouse.io/scoutspace/jobs/5489232008",
-    "urls": [
-      "https://go.vansh.nyc/1CU?s=y",
-      "https://job-boards.greenhouse.io/scoutspace/jobs/5489232008"
     ]
   },
   "seagate::client edge engineering intern software": {
@@ -19487,6 +19494,18 @@
       "https://go.vansh.nyc/1Zf?s=y"
     ]
   },
+  "teleflex::engineering intern software": {
+    "company": "Teleflex",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/25V?s=y",
+    "urls": [
+      "https://go.vansh.nyc/25V?s=y"
+    ]
+  },
   "tensordyne::embedded intern software system": {
     "company": "Tensordyne",
     "notified_at": "2026-12-02T14:03:12.754704+00:00",
@@ -20569,6 +20588,18 @@
       "https://jobs.workable.com/view/aDJY6shK1jwgmps6W5jRwK/c-developer-intern-(remote-work"
     ]
   },
+  "uber::engineering intern phd software": {
+    "company": "Uber",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineering Intern - PhD",
+    "url": "https://www.uber.com/global/en/careers/list/306243",
+    "urls": [
+      "https://www.uber.com/global/en/careers/list/306243"
+    ]
+  },
   "uberfreight::engineer intern software": {
     "company": "Uber Freight",
     "notified_at": "2026-12-01T16:27:48.648208+00:00",
@@ -21348,6 +21379,18 @@
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
     "urls": [
       "https://careers.withwaymo.com/jobs?gh_jid=8465430"
+    ]
+  },
+  "waymo::engineering integrity intern ms onboard phd software summer": {
+    "company": "Waymo",
+    "notified_at": "2026-12-19T18:42:24.285064+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "2027 Summer Intern - MS/PhD - Software Engineering - Onboard Software Integrity",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161",
+    "urls": [
+      "https://careers.withwaymo.com/jobs?gh_jid=8234161"
     ]
   },
   "wegelectric::intern management product": {
