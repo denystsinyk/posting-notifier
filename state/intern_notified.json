@@ -671,18 +671,6 @@
       "https://go.vansh.nyc/1Ii?s=y"
     ]
   },
-  "altera::engineer fpga intern software": {
-    "company": "Altera",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "FPGA Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1Et?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Et?s=y"
-    ]
-  },
   "amazon::a2c associate consultant delivery intern professional services": {
     "company": "\ud83d\udd25 Amazon",
     "notified_at": "2026-12-16T18:40:01.260252+00:00",
@@ -3141,18 +3129,6 @@
       "https://cadence.wd1.myworkdayjobs.com/univ_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251"
     ]
   },
-  "cadence::engineering intern software": {
-    "company": "Cadence",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1El?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1El?s=y"
-    ]
-  },
   "caesarsentertainment::cybersecurity iam intern": {
     "company": "Caesars Entertainment",
     "notified_at": "2026-11-20T23:16:01.665526+00:00",
@@ -3708,30 +3684,6 @@
       "https://go.vansh.nyc/1RO?s=y"
     ]
   },
-  "cas::ai analytics business data focus intern ml": {
-    "company": "CAS",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Business Data Analytics Intern, AI/ML Focus",
-    "url": "https://go.vansh.nyc/1E5?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1E5?s=y"
-    ]
-  },
-  "cas::business data governance intern technology": {
-    "company": "CAS",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Technology Intern, Business Data Governance",
-    "url": "https://go.vansh.nyc/1E6?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1E6?s=y"
-    ]
-  },
   "cas::development intern operations technology": {
     "company": "CAS",
     "notified_at": "2026-11-23T11:02:07.892096+00:00",
@@ -3742,18 +3694,6 @@
     "url": "https://go.vansh.nyc/1GH?s=y",
     "urls": [
       "https://go.vansh.nyc/1GH?s=y"
-    ]
-  },
-  "cas::engineer infrastructure intern technology": {
-    "company": "CAS",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Infrastructure Engineer Intern, Technology",
-    "url": "https://go.vansh.nyc/1Ej?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Ej?s=y"
     ]
   },
   "caterpillar::information intern technology": {
@@ -3898,6 +3838,54 @@
     "url": "https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job",
     "urls": [
       "https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job"
+    ]
+  },
+  "chicagotransitauthority::analysis asset computer data intern safety": {
+    "company": "Chicago Transit Authority",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Safety Computer Asset/Data Analysis Intern",
+    "url": "https://go.vansh.nyc/26m?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26m?s=y"
+    ]
+  },
+  "chicagotransitauthority::analyst data intern safety": {
+    "company": "Chicago Transit Authority",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Safety Data Analyst Intern",
+    "url": "https://go.vansh.nyc/26n?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26n?s=y"
+    ]
+  },
+  "chicagotransitauthority::analyst data intern transit": {
+    "company": "Chicago Transit Authority",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Transit Data Analyst Intern",
+    "url": "https://go.vansh.nyc/26l?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26l?s=y"
+    ]
+  },
+  "chicagotransitauthority::analytics and data intern project": {
+    "company": "Chicago Transit Authority",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Project and Data Analytics Intern",
+    "url": "https://go.vansh.nyc/26o?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26o?s=y"
     ]
   },
   "chicagowhitesox::development intern research": {
@@ -4058,18 +4046,6 @@
     "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704",
     "urls": [
       "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704"
-    ]
-  },
-  "cisco::ai ii intern researcher": {
-    "company": "Cisco",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "AI Researcher II Intern",
-    "url": "https://go.vansh.nyc/1Eb?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Eb?s=y"
     ]
   },
   "cisco::analyst data ii intern science": {
@@ -5532,18 +5508,6 @@
     "url": "https://dover.wd103.myworkdayjobs.com/Dover/job/Keosauqua-Iowa-USA/Product-Management-Intern_JR102326",
     "urls": [
       "https://dover.wd103.myworkdayjobs.com/Dover/job/Keosauqua-Iowa-USA/Product-Management-Intern_JR102326"
-    ]
-  },
-  "draftkings::data engineer intern": {
-    "company": "DraftKings",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Data Engineer Intern",
-    "url": "https://go.vansh.nyc/1Ex?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Ex?s=y"
     ]
   },
   "draper::cyber effects engineering intern": {
@@ -7256,7 +7220,7 @@
   },
   "generaldynamicsmission::engineering intern software test": {
     "company": "General Dynamics Mission Systems",
-    "notified_at": "2026-12-17T18:55:15.821876+00:00",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -7464,18 +7428,6 @@
       "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101"
     ]
   },
-  "globalfoundries::ai analytics digital intern manufacturing ml": {
-    "company": "GlobalFoundries",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "AI/ML Analytics Intern, Digital Manufacturing",
-    "url": "https://go.vansh.nyc/1EA?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1EA?s=y"
-    ]
-  },
   "globalfoundries::ai development enabled intern pdk": {
     "company": "GlobalFoundries",
     "notified_at": "2026-11-27T14:43:06.409564+00:00",
@@ -7666,7 +7618,7 @@
   },
   "gpc::cloud intern sre": {
     "company": "GPC",
-    "notified_at": "2026-12-14T05:27:16.564259+00:00",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -7690,7 +7642,7 @@
   },
   "gpc::developer intern software": {
     "company": "GPC",
-    "notified_at": "2026-12-15T16:56:25.590314+00:00",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -8108,7 +8060,7 @@
   },
   "honeywell::computer engineer intern science software summer": {
     "company": "Honeywell",
-    "notified_at": "2026-12-03T16:46:39.182477+00:00",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -8164,18 +8116,6 @@
     "url": "https://go.vansh.nyc/1RS?s=y",
     "urls": [
       "https://go.vansh.nyc/1RS?s=y"
-    ]
-  },
-  "honeywellaerospace::engineer intern semiconductor": {
-    "company": "Honeywell Aerospace",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Semiconductor Engineer Intern",
-    "url": "https://go.vansh.nyc/1E3?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1E3?s=y"
     ]
   },
   "hp::aiml engineering hp intern iq platform software": {
@@ -8844,19 +8784,6 @@
     "url": "https://go.vansh.nyc/1RM?s=y",
     "urls": [
       "https://go.vansh.nyc/1RM?s=y"
-    ]
-  },
-  "illinoistoolworks::engineering intern software": {
-    "company": "Illinois Tool Works",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1EF?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1EF?s=y",
-      "https://go.vansh.nyc/1EG?s=y"
     ]
   },
   "illumio::ai automation based intern performance scale test": {
@@ -10255,18 +10182,6 @@
       "https://go.vansh.nyc/1TZ?s=y"
     ]
   },
-  "kududynamics::developer intern software": {
-    "company": "Kudu Dynamics",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Developer Intern \ud83c\uddfa\ud83c\uddf8",
-    "url": "https://go.vansh.nyc/1Eu?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Eu?s=y"
-    ]
-  },
   "kududynamics::engineering intern software": {
     "company": "Kudu Dynamics",
     "notified_at": "2026-11-23T22:50:23.217383+00:00",
@@ -11185,30 +11100,6 @@
     "url": "https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1",
     "urls": [
       "https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1"
-    ]
-  },
-  "marias::developer intern software": {
-    "company": "Marias Technology",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Developer Intern",
-    "url": "https://go.vansh.nyc/1E4?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1E4?s=y"
-    ]
-  },
-  "marias::intern software tester": {
-    "company": "Marias Technology",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Tester Intern",
-    "url": "https://go.vansh.nyc/1Ei?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Ei?s=y"
     ]
   },
   "mariastechnology::developer intern software": {
@@ -12531,18 +12422,6 @@
       "https://go.vansh.nyc/1Iy?s=y"
     ]
   },
-  "nationalinterstateinsurance::data developer engineer intern": {
-    "company": "National Interstate Insurance",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Data Engineer Developer Intern",
-    "url": "https://go.vansh.nyc/1Ek?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Ek?s=y"
-    ]
-  },
   "navyfederal::analyst business intelligence intern": {
     "company": "Navy Federal",
     "notified_at": "2026-12-19T21:53:50.745724+00:00",
@@ -12594,18 +12473,6 @@
     "urls": [
       "https://go.vansh.nyc/1Uf?s=y",
       "https://neboagency.applytojob.com/apply/LjpaOqetOU"
-    ]
-  },
-  "nelnet::analytics data intern": {
-    "company": "Nelnet",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Data Analytics Intern",
-    "url": "https://go.vansh.nyc/1Ev?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Ev?s=y"
     ]
   },
   "neogen::embedded engineer intern systems": {
@@ -13232,18 +13099,6 @@
       "https://go.vansh.nyc/1Im?s=y"
     ]
   },
-  "nvidia::ai engineering finance intern": {
-    "company": "NVIDIA",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Finance AI Engineering Intern",
-    "url": "https://go.vansh.nyc/1Eh?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Eh?s=y"
-    ]
-  },
   "nvidia::and automation industrial intern management omniverse product simulation summer": {
     "company": "NVIDIA",
     "notified_at": "2026-12-16T07:53:25.687434+00:00",
@@ -13405,17 +13260,14 @@
   },
   "oclc::engineer intern software": {
     "company": "OCLC",
-    "notified_at": "2026-12-17T00:45:31.946174+00:00",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineer Intern",
-    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1",
+    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987",
     "urls": [
-      "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1",
-      "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987",
-      "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989",
-      "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993"
+      "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987"
     ]
   },
   "oclc::engineer intern software summer": {
@@ -13884,6 +13736,7 @@
     "title": "Software Support Intern",
     "url": "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675?jr_id=6b1a112d75b6738bbb62d3b9",
     "urls": [
+      "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675",
       "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675?jr_id=6b1a112d75b6738bbb62d3b9"
     ]
   },
@@ -15516,18 +15369,6 @@
       "https://rockwellautomation.wd1.myworkdayjobs.com/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1"
     ]
   },
-  "rockwellautomation::engineering firmware intern": {
-    "company": "Rockwell Automation",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Firmware Engineering Intern \ud83d\udec2",
-    "url": "https://go.vansh.nyc/1Ey?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Ey?s=y"
-    ]
-  },
   "roku::ai engineering intern": {
     "company": "Roku",
     "notified_at": "2026-12-16T18:40:01.260252+00:00",
@@ -16079,6 +15920,18 @@
     "url": "https://go.vansh.nyc/1Yt?s=y",
     "urls": [
       "https://go.vansh.nyc/1Yt?s=y"
+    ]
+  },
+  "saintgobain::business data intelligence intern manufacturing": {
+    "company": "Saint-Gobain",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Manufacturing Data & Business Intelligence Intern",
+    "url": "https://go.vansh.nyc/26p?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26p?s=y"
     ]
   },
   "salesforce::ai builder intern": {
@@ -16678,7 +16531,8 @@
     "company": "Setpoint Medical Corporation",
     "notified_at": "2026-12-19T21:53:50.745724+00:00",
     "sources": [
-      "ApplyGuy/2027-Internships"
+      "ApplyGuy/2027-Internships",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software/Firmware Engineering Internship/Co-Op",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
@@ -16720,18 +16574,6 @@
     "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
     "urls": [
       "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"
-    ]
-  },
-  "sezzle::a engineering intern": {
-    "company": "Sezzle",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "A.I. Engineering Intern",
-    "url": "https://go.vansh.nyc/1Es?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Es?s=y"
     ]
   },
   "sharkninja::advanced august development engineering firmware intern may summer to": {
@@ -17165,18 +17007,6 @@
       "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true"
     ]
   },
-  "silverlogic::ai consultant engineer intern": {
-    "company": "The SilverLogic",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "AI Engineer/Consultant Intern",
-    "url": "https://go.vansh.nyc/1EE?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1EE?s=y"
-    ]
-  },
   "simonsfoundation::engineer intern software": {
     "company": "Simons Foundation",
     "notified_at": "2026-12-02T14:03:12.754704+00:00",
@@ -17554,42 +17384,6 @@
       "https://smithnephew.wd5.myworkdayjobs.com/en-US/external/job/US---Pittsburgh-PA/Intern-Robotics-Software-Engineering_R92482"
     ]
   },
-  "smule::applied intern research scientist": {
-    "company": "Smule",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Applied Research Scientist Intern",
-    "url": "https://go.vansh.nyc/1Em?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Em?s=y"
-    ]
-  },
-  "smule::engineer intern learning machine": {
-    "company": "Smule",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Machine Learning Engineer Intern",
-    "url": "https://go.vansh.nyc/1En?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1En?s=y"
-    ]
-  },
-  "smule::engineer intern research": {
-    "company": "Smule",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Research Engineer Intern",
-    "url": "https://go.vansh.nyc/1Eo?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Eo?s=y"
-    ]
-  },
   "snap::engineer intern software summer": {
     "company": "\ud83d\udd25 Snap",
     "notified_at": "2026-12-15T16:56:25.590314+00:00",
@@ -17788,6 +17582,18 @@
     "url": "https://go.vansh.nyc/1Yz?s=y",
     "urls": [
       "https://go.vansh.nyc/1Yz?s=y"
+    ]
+  },
+  "spectrumbrands::ai automation development intern": {
+    "company": "Spectrum Brands",
+    "notified_at": "2026-12-20T20:28:38.255982+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "AI & Automation Development Intern",
+    "url": "https://go.vansh.nyc/26k?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26k?s=y"
     ]
   },
   "spglobal::design index intern summer": {
@@ -19666,18 +19472,6 @@
       "https://go.vansh.nyc/1Ru?s=y"
     ]
   },
-  "transunion::analytics data intern science": {
-    "company": "TransUnion",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Data Science & Analytics Intern",
-    "url": "https://go.vansh.nyc/1Ea?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Ea?s=y"
-    ]
-  },
   "trccompanies::gis intern": {
     "company": "TRC Companies",
     "notified_at": "2026-12-17T00:45:31.946174+00:00",
@@ -20798,18 +20592,6 @@
       "https://whitecap.wd1.myworkdayjobs.com/careers/job/Atlanta_30360/Corporate-Intern---Product-Strategy_WCJR-036870"
     ]
   },
-  "whitecapsupply::corporate information intern security": {
-    "company": "White Cap Supply Holdings",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Information Security Intern, Corporate",
-    "url": "https://go.vansh.nyc/1Ew?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Ew?s=y"
-    ]
-  },
   "williamsinternational::developer intern stack": {
     "company": "Williams International",
     "notified_at": "2026-12-09T04:34:02.226434+00:00",
@@ -20978,18 +20760,6 @@
     "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
     "urls": [
       "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
-    ]
-  },
-  "wurl::data engineering intern": {
-    "company": "Wurl",
-    "notified_at": "2026-11-20T17:07:36.653641+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Data Engineering Intern",
-    "url": "https://go.vansh.nyc/1Ep?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Ep?s=y"
     ]
   },
   "xonaspace::engineering intern productivity software": {
