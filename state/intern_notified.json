@@ -71,6 +71,18 @@
       "https://go.vansh.nyc/1Vc?s=y"
     ]
   },
+  "abbvie::business data engineering intern software solutions technology undergraduate": {
+    "company": "AbbVie",
+    "notified_at": "2026-12-20T23:47:23.500532+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
+    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
+    "urls": [
+      "https://jobs.smartrecruiters.com/AbbVie/3743990017553036"
+    ]
+  },
   "absci::ai antibody design intern research": {
     "company": "Absci",
     "notified_at": "2026-12-09T04:34:02.226434+00:00",
@@ -3129,18 +3141,6 @@
       "https://cadence.wd1.myworkdayjobs.com/univ_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251"
     ]
   },
-  "caesarsentertainment::cybersecurity iam intern": {
-    "company": "Caesars Entertainment",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "IAM Cybersecurity Intern",
-    "url": "https://go.vansh.nyc/1ES?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1ES?s=y"
-    ]
-  },
   "calamosinvestments::application development intern": {
     "company": "Calamos Investments",
     "notified_at": "2026-11-21T04:10:18.165681+00:00",
@@ -3888,6 +3888,18 @@
       "https://go.vansh.nyc/26o?s=y"
     ]
   },
+  "chicagotransitauthority::analytics intern planning transportation": {
+    "company": "Chicago Transit Authority",
+    "notified_at": "2026-12-20T23:47:23.500532+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Transportation Planning Analytics Intern",
+    "url": "https://go.vansh.nyc/26r?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26r?s=y"
+    ]
+  },
   "chicagowhitesox::development intern research": {
     "company": "Chicago White Sox",
     "notified_at": "2026-12-05T01:13:35.775764+00:00",
@@ -4046,18 +4058,6 @@
     "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704",
     "urls": [
       "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704"
-    ]
-  },
-  "cisco::analyst data ii intern science": {
-    "company": "Cisco",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Data Science Analyst II Intern",
-    "url": "https://go.vansh.nyc/1F1?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1F1?s=y"
     ]
   },
   "cisco::backend engineer intern software stack": {
@@ -5861,30 +5861,6 @@
     "url": "https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply",
     "urls": [
       "https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply"
-    ]
-  },
-  "epwealthadvisors::ai data engineering intern": {
-    "company": "EP Wealth Advisors",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Data AI Engineering Intern",
-    "url": "https://go.vansh.nyc/1F4?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1F4?s=y"
-    ]
-  },
-  "epwealthadvisors::cybersecurity intern": {
-    "company": "EP Wealth Advisors",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Cybersecurity Intern",
-    "url": "https://go.vansh.nyc/1F5?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1F5?s=y"
     ]
   },
   "ericsson::engineer integration intern": {
@@ -7739,18 +7715,6 @@
       "https://job-boards.greenhouse.io/gusto/jobs/8415853"
     ]
   },
-  "gusto::insights intern": {
-    "company": "Gusto",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Insights Intern",
-    "url": "https://go.vansh.nyc/1EO?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1EO?s=y"
-    ]
-  },
   "handshake::engineer intern software": {
     "company": "Handshake",
     "notified_at": "2026-12-17T06:53:22.444730+00:00",
@@ -7888,18 +7852,6 @@
     "urls": [
       "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294",
       "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1"
-    ]
-  },
-  "hewlettpackardenterprise::ai engineering intern technical": {
-    "company": "Hewlett Packard Enterprise",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "AI Engineering Technical Intern",
-    "url": "https://go.vansh.nyc/1ER?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1ER?s=y"
     ]
   },
   "hewlettpackardenterprise::cloud developer intern": {
@@ -8898,6 +8850,18 @@
     "url": "https://go.vansh.nyc/1HR?s=y",
     "urls": [
       "https://go.vansh.nyc/1HR?s=y"
+    ]
+  },
+  "indianadepartmentofcorrection::analytics and data governor intern of office s": {
+    "company": "Indiana Department of Correction",
+    "notified_at": "2026-12-20T23:47:23.500532+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Governor's Intern, Office of Data and Analytics",
+    "url": "https://go.vansh.nyc/26s?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26s?s=y"
     ]
   },
   "indie::camera host intern tools": {
@@ -10809,18 +10773,6 @@
     "urls": [
       "https://go.vansh.nyc/1V4?s=y",
       "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007"
-    ]
-  },
-  "lucidmotors::ai infotainment intern ml vehicle": {
-    "company": "Lucid Motors",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "AI/ML Intern, Vehicle Infotainment",
-    "url": "https://go.vansh.nyc/1EM?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1EM?s=y"
     ]
   },
   "lucidmotors::engineering intern it salesforce": {
@@ -14293,18 +14245,6 @@
       "https://go.vansh.nyc/1WG?s=y"
     ]
   },
-  "ptc::cad cloud data engineering intern management stack": {
-    "company": "PTC",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Full-Stack Engineering Intern, Cloud Data Management (CAD)",
-    "url": "https://go.vansh.nyc/1EX?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1EX?s=y"
-    ]
-  },
   "ptc::engineering intern onshape security": {
     "company": "PTC",
     "notified_at": "2026-12-17T06:53:22.444730+00:00",
@@ -14512,20 +14452,6 @@
     "url": "https://rakuten.wd1.myworkdayjobs.com/rakutenamericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171",
     "urls": [
       "https://rakuten.wd1.myworkdayjobs.com/rakutenamericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171"
-    ]
-  },
-  "ralliant::ai building engineering intern software": {
-    "company": "Ralliant",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "SimplifyJobs/Summer2027-Internships",
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Engineering Intern, AI Building",
-    "url": "https://go.vansh.nyc/1EU?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1EU?s=y",
-      "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324"
     ]
   },
   "ralliant::ai innovation intern product quality": {
@@ -14829,18 +14755,6 @@
       "https://go.vansh.nyc/22T?s=y"
     ]
   },
-  "renesaselectronics::engineering firmware intern": {
-    "company": "Renesas Electronics",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Firmware Engineering Intern",
-    "url": "https://go.vansh.nyc/1ET?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1ET?s=y"
-    ]
-  },
   "renishaw::experience intern work": {
     "company": "Renishaw",
     "notified_at": "2026-12-02T14:03:12.754704+00:00",
@@ -15031,18 +14945,6 @@
     "url": "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us",
     "urls": [
       "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us"
-    ]
-  },
-  "rivian::ai autonomy engineering intern platform software": {
-    "company": "Rivian",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Engineering Intern, AI Platform, Autonomy",
-    "url": "https://go.vansh.nyc/1F3?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1F3?s=y"
     ]
   },
   "rivian::ai autonomy engineering intern platform software summer": {
@@ -16901,20 +16803,6 @@
       "https://go.vansh.nyc/1Zj?s=y"
     ]
   },
-  "sierraspace::engineering intern software": {
-    "company": "Sierra Space",
-    "notified_at": "2026-11-20T23:16:01.665526+00:00",
-    "sources": [
-      "SimplifyJobs/Summer2027-Internships",
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Engineering Intern \ud83c\uddfa\ud83c\uddf8",
-    "url": "https://go.vansh.nyc/1EY?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1EY?s=y",
-      "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1"
-    ]
-  },
   "signetjewelers::application intern management software": {
     "company": "Signetjewelers",
     "notified_at": "2026-12-10T08:04:47.266635+00:00",
@@ -17632,6 +17520,18 @@
     "urls": [
       "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
       "https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"
+    ]
+  },
+  "spx::intern it": {
+    "company": "SPX Technologies",
+    "notified_at": "2026-12-20T23:47:23.500532+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "IT Intern",
+    "url": "https://go.vansh.nyc/26t?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26t?s=y"
     ]
   },
   "squarepointcapital::developer intern software": {
