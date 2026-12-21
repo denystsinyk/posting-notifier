@@ -75,11 +75,13 @@
     "company": "AbbVie",
     "notified_at": "2026-12-20T23:47:23.500532+00:00",
     "sources": [
-      "SimplifyJobs/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
     ],
     "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
     "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
     "urls": [
+      "https://go.vansh.nyc/26u?s=y",
       "https://jobs.smartrecruiters.com/AbbVie/3743990017553036"
     ]
   },
@@ -421,6 +423,18 @@
     "url": "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80",
     "urls": [
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80"
+    ]
+  },
+  "ag::applications developer engineering internship long term": {
+    "company": "Ag",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Long-term Internship - Engineering Applications Developer",
+    "url": "https://ag.wd3.myworkdayjobs.com/airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
+    "urls": [
+      "https://ag.wd3.myworkdayjobs.com/airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337"
     ]
   },
   "aggreko::engineer intern software": {
@@ -1342,6 +1356,18 @@
       "SimplifyJobs/Summer2027-Internships"
     ],
     "title": "Application Developer Intern",
+    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a",
+    "urls": [
+      "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a"
+    ]
+  },
+  "apexanalytix::application developer internship": {
+    "company": "apexanalytix",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Application Developer Internship",
     "url": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a",
     "urls": [
       "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a"
@@ -6064,7 +6090,7 @@
   },
   "fieldpulse::ai internship manager product": {
     "company": "FieldPulse",
-    "notified_at": "2026-12-09T04:34:02.226434+00:00",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
     "sources": [
       "ApplyGuy/2027-Internships"
     ],
@@ -6076,7 +6102,7 @@
   },
   "fieldpulse::internship it procurement": {
     "company": "FieldPulse",
-    "notified_at": "2026-12-09T04:34:02.226434+00:00",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
     "sources": [
       "ApplyGuy/2027-Internships"
     ],
@@ -7666,7 +7692,7 @@
   },
   "greenlancerenergy::engineer intern internship software summer": {
     "company": "GreenLancer Energy, Inc.",
-    "notified_at": "2026-12-10T08:04:47.266635+00:00",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
     "sources": [
       "ApplyGuy/2027-Internships"
     ],
@@ -9008,7 +9034,7 @@
   },
   "insciphercareers::ai intern product": {
     "company": "Inscipher Careers",
-    "notified_at": "2026-11-25T12:17:51.536339+00:00",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
     "sources": [
       "ApplyGuy/2027-Internships"
     ],
@@ -12290,6 +12316,18 @@
       "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627"
     ]
   },
+  "my7elevenhr::data engineer intern": {
+    "company": "My 7 Elevenhr",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Data Engineer Intern",
+    "url": "https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281",
+    "urls": [
+      "https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281"
+    ]
+  },
   "my7elevenhr::engineer intern software": {
     "company": "My 7 Elevenhr",
     "notified_at": "2026-12-19T02:27:52.039961+00:00",
@@ -12554,8 +12592,8 @@
     ]
   },
   "neurospark::content developer gtm intern relations technical": {
-    "company": "Neurospark",
-    "notified_at": "2026-11-25T12:17:51.536339+00:00",
+    "company": "NeuroSpark",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
     "sources": [
       "ApplyGuy/2027-Internships"
     ],
@@ -16766,6 +16804,18 @@
       "https://go.vansh.nyc/1Lk?s=y"
     ]
   },
+  "siemensdigitalsoftware::ai development intern program software strategic student": {
+    "company": "Siemens Digital Industries Software",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Strategic Student Program AI Software Development Intern",
+    "url": "https://go.vansh.nyc/26x?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26x?s=y"
+    ]
+  },
   "siemensdigitalsoftware::development eda hav intern program software strategic student": {
     "company": "Siemens Digital Industries Software",
     "notified_at": "2026-12-14T05:27:16.564259+00:00",
@@ -16801,6 +16851,43 @@
     "urls": [
       "https://go.vansh.nyc/1Zi?s=y",
       "https://go.vansh.nyc/1Zj?s=y"
+    ]
+  },
+  "siemensdigitalsoftware::development intern program software strategic student": {
+    "company": "Siemens Digital Industries Software",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Strategic Student Program Software Development Intern",
+    "url": "https://go.vansh.nyc/26v?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26v?s=y",
+      "https://go.vansh.nyc/26z?s=y"
+    ]
+  },
+  "siemensdigitalsoftware::engineering infrastructure intern program security software strategic student": {
+    "company": "Siemens Digital Industries Software",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Strategic Student Program Infrastructure Security Software Engineering Intern",
+    "url": "https://go.vansh.nyc/26y?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26y?s=y"
+    ]
+  },
+  "siemensdigitalsoftware::engineering intern program software strategic student": {
+    "company": "Siemens Digital Industries Software",
+    "notified_at": "2026-12-21T04:09:02.411680+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Strategic Student Program Software Engineering Intern",
+    "url": "https://go.vansh.nyc/26w?s=y",
+    "urls": [
+      "https://go.vansh.nyc/26w?s=y"
     ]
   },
   "signetjewelers::application intern management software": {
