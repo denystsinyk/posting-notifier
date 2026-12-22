@@ -950,18 +950,6 @@
       "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009"
     ]
   },
-  "amd::bios co engineering op": {
-    "company": "\ud83d\udd25 AMD",
-    "notified_at": "2026-11-22T15:33:14.604505+00:00",
-    "sources": [
-      "SimplifyJobs/Summer2027-Internships"
-    ],
-    "title": "BIOS Engineering Co-op \ud83c\udf93",
-    "url": "https://careers.amd.com/jobs/90475?icims=1&lang=en-us",
-    "urls": [
-      "https://careers.amd.com/jobs/90475?icims=1&lang=en-us"
-    ]
-  },
   "amentum::hls intern visualization": {
     "company": "Amentum",
     "notified_at": "2026-12-01T00:15:24.638210+00:00",
@@ -2903,6 +2891,18 @@
       "https://go.vansh.nyc/1X8?s=y"
     ]
   },
+  "bosch::agentic ai engineer intern platform software": {
+    "company": "Bosch",
+    "notified_at": "2026-12-22T17:24:25.960133+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern, Agentic AI Platform",
+    "url": "https://go.vansh.nyc/27t?s=y",
+    "urls": [
+      "https://go.vansh.nyc/27t?s=y"
+    ]
+  },
   "bosch::ai foundation intern ml models": {
     "company": "Bosch",
     "notified_at": "2026-12-22T09:51:59.477775+00:00",
@@ -3829,6 +3829,18 @@
     "url": "https://go.vansh.nyc/24m?s=y",
     "urls": [
       "https://go.vansh.nyc/24m?s=y"
+    ]
+  },
+  "centrica::intern technology": {
+    "company": "Centrica",
+    "notified_at": "2026-12-22T17:24:25.960133+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Technology Intern",
+    "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
+    "urls": [
+      "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714"
     ]
   },
   "charlesschwab::engineering intern model only risk software southlake": {
@@ -9905,6 +9917,18 @@
       "https://go.vansh.nyc/242?s=y"
     ]
   },
+  "kodiakrobotics::intern software": {
+    "company": "Kodiak Robotics",
+    "notified_at": "2026-12-22T17:24:25.960133+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Intern",
+    "url": "https://go.vansh.nyc/27p?s=y",
+    "urls": [
+      "https://go.vansh.nyc/27p?s=y"
+    ]
+  },
   "komatsu::intern robotics": {
     "company": "Komatsu",
     "notified_at": "2026-12-11T17:42:11.893261+00:00",
@@ -12757,11 +12781,13 @@
     "company": "\ud83d\udd25 NVIDIA",
     "notified_at": "2026-12-22T02:48:48.571639+00:00",
     "sources": [
-      "SimplifyJobs/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
     ],
     "title": "Treasury Accounting AI Solution Engineer Intern",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
     "urls": [
+      "https://go.vansh.nyc/27s?s=y",
       "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589"
     ]
   },
@@ -13642,6 +13668,20 @@
     "url": "https://go.vansh.nyc/1U6?s=y",
     "urls": [
       "https://go.vansh.nyc/1U6?s=y"
+    ]
+  },
+  "pncfinancialservices::intern technology undergraduate": {
+    "company": "PNC Financial Services",
+    "notified_at": "2026-12-22T17:24:25.960133+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Technology Undergraduate Intern",
+    "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1",
+    "urls": [
+      "https://go.vansh.nyc/27r?s=y",
+      "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1"
     ]
   },
   "podium::engineer intern software": {
