@@ -917,14 +917,14 @@
   },
   "amazon::engineer intern software": {
     "company": "Amazon",
-    "notified_at": "2026-12-19T02:27:52.039961+00:00",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
     "sources": [
       "vanshb03/Summer2027-Internships"
     ],
     "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/25H?s=y",
+    "url": "https://go.vansh.nyc/27U?s=y",
     "urls": [
-      "https://go.vansh.nyc/25H?s=y"
+      "https://go.vansh.nyc/27U?s=y"
     ]
   },
   "amazon::engineering intern software": {
@@ -992,12 +992,14 @@
     "company": "Amentum",
     "notified_at": "2026-12-22T22:17:20.344382+00:00",
     "sources": [
+      "SimplifyJobs/Summer2027-Internships",
       "vanshb03/Summer2027-Internships"
     ],
     "title": "Software Engineer Intern \ud83c\uddfa\ud83c\uddf8",
     "url": "https://go.vansh.nyc/27E?s=y",
     "urls": [
-      "https://go.vansh.nyc/27E?s=y"
+      "https://go.vansh.nyc/27E?s=y",
+      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117"
     ]
   },
   "amentum::hls intern visualization": {
@@ -2701,6 +2703,18 @@
     "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612",
     "urls": [
       "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612"
+    ]
+  },
+  "bloomenergy::engineering intern software system test": {
+    "company": "Bloom Energy",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "System Test Engineering Software Intern",
+    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+    "urls": [
+      "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946"
     ]
   },
   "bluecrossandblueshieldofkansas::cyber iam intern security": {
@@ -4504,6 +4518,18 @@
       "https://coheretechnology.applytojob.com/apply/SORZIOlpxs"
     ]
   },
+  "coherent::aps chain data intern management readiness supply": {
+    "company": "Coherent Corp.",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Supply Chain Data Management & APS Readiness Intern",
+    "url": "https://go.vansh.nyc/27M?s=y",
+    "urls": [
+      "https://go.vansh.nyc/27M?s=y"
+    ]
+  },
   "coinbase::engineer intern security": {
     "company": "Coinbase",
     "notified_at": "2026-11-25T21:55:05.153423+00:00",
@@ -5242,6 +5268,20 @@
       "https://apply.workable.com/cwill-us/j/D6136D8314/"
     ]
   },
+  "cylndrstudios::developer intern junior": {
+    "company": "CYLNDR Studios",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Junior Developer Intern",
+    "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+    "urls": [
+      "https://go.vansh.nyc/27H?s=y",
+      "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153"
+    ]
+  },
   "dairylandpowercooperative::engineering intern software": {
     "company": "Dairyland Power Cooperative",
     "notified_at": "2026-12-01T00:15:24.638210+00:00",
@@ -5800,6 +5840,18 @@
       "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004"
     ]
   },
+  "elementbiosciences::embedded intern system": {
+    "company": "Element Biosciences",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Embedded System Intern",
+    "url": "https://go.vansh.nyc/27N?s=y",
+    "urls": [
+      "https://go.vansh.nyc/27N?s=y"
+    ]
+  },
   "elevancehealth::analytics clinical intern undergraduate": {
     "company": "Elevance Health",
     "notified_at": "2026-11-26T13:42:40.891996+00:00",
@@ -6091,6 +6143,18 @@
     "url": "https://go.vansh.nyc/248?s=y",
     "urls": [
       "https://go.vansh.nyc/248?s=y"
+    ]
+  },
+  "faith::ai engineer intern": {
+    "company": "Faith Technologies",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "AI Engineer Intern",
+    "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
+    "urls": [
+      "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516"
     ]
   },
   "falcomm::ai cad engineer integration intern ml software": {
@@ -6626,6 +6690,18 @@
     "url": "https://go.vansh.nyc/1Ts?s=y",
     "urls": [
       "https://go.vansh.nyc/1Ts?s=y"
+    ]
+  },
+  "gaig::intern management product summer": {
+    "company": "Gaig",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Product Management Intern (Summer 2027)",
+    "url": "https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/Product-Management-Intern--Summer-2027-_R10018",
+    "urls": [
+      "https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/Product-Management-Intern--Summer-2027-_R10018"
     ]
   },
   "gardacapitalpartners::c engineer intern software": {
@@ -8734,12 +8810,14 @@
     "company": "Illinois Tool Works",
     "notified_at": "2026-12-22T22:17:20.344382+00:00",
     "sources": [
-      "SimplifyJobs/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
     ],
     "title": "Software Development Intern",
     "url": "https://careers.itw.com/global/en/job/JR11781",
     "urls": [
       "https://careers.itw.com/global/en/job/JR11781",
+      "https://go.vansh.nyc/27R?s=y",
       "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781"
     ]
   },
@@ -8961,6 +9039,18 @@
     "urls": [
       "https://jobs.workable.com/view/1ms66L5tLnThmxuxZbcAtY/hybrid-summer-2027-software-engineering-intern-in-madison-at-infleqtion",
       "https://jobs.workable.com/view/4jHjRtXPWQFa5ir269kbnS/hybrid-summer-2027-software-engineering-intern-in-boulder-at-infleqtion"
+    ]
+  },
+  "infleqtion::intern quantum software": {
+    "company": "Infleqtion",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Quantum Software Intern",
+    "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
+    "urls": [
+      "https://apply.workable.com/infleqtion/j/EB77DE8198/apply"
     ]
   },
   "infleqtion::internship qsw quantum software summer": {
@@ -9786,6 +9876,18 @@
       "https://go.vansh.nyc/1Vl?s=y"
     ]
   },
+  "keplercommunications::embedded engineering intern software": {
+    "company": "Kepler Communications Inc.",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Embedded Software Engineering Intern",
+    "url": "https://go.vansh.nyc/27O?s=y",
+    "urls": [
+      "https://go.vansh.nyc/27O?s=y"
+    ]
+  },
   "keyfactorcampusrecruiting::ai analytics development intern software": {
     "company": "Keyfactor, Inc. Campus Recruiting",
     "notified_at": "2026-12-14T23:11:40.526026+00:00",
@@ -10351,6 +10453,18 @@
     "url": "https://go.vansh.nyc/1Xi?s=y",
     "urls": [
       "https://go.vansh.nyc/1Xi?s=y"
+    ]
+  },
+  "leidos::ai assessment authorization automation development intern": {
+    "company": "Leidos",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "AI/Automation Development Intern, Assessment & Authorization",
+    "url": "https://go.vansh.nyc/27Q?s=y",
+    "urls": [
+      "https://go.vansh.nyc/27Q?s=y"
     ]
   },
   "leidos::ai engineering intern software": {
@@ -13410,6 +13524,18 @@
     "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161",
     "urls": [
       "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161"
+    ]
+  },
+  "pae::engineer intern software summer": {
+    "company": "Pae",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Intern - Software Engineer Summer Intern",
+    "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
+    "urls": [
+      "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117"
     ]
   },
   "pae::intern programmer software": {
@@ -17018,16 +17144,14 @@
   },
   "signetjewelers::developer intern": {
     "company": "Signet Jewelers",
-    "notified_at": "2026-12-01T00:15:24.638210+00:00",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
     "sources": [
       "ApplyGuy/2027-Internships",
-      "SimplifyJobs/Summer2027-Internships",
-      "vanshb03/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships"
     ],
     "title": "Developer Intern",
     "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731",
     "urls": [
-      "https://go.vansh.nyc/1ME?s=y",
       "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731",
       "https://signetjewelers.wd1.myworkdayjobs.com/signetcorporatecareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731"
     ]
@@ -18237,6 +18361,18 @@
       "https://synopsys.avature.net/careers/JobDetail/20043"
     ]
   },
+  "synopsys::ai intern": {
+    "company": "Synopsys",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "AI Intern",
+    "url": "https://go.vansh.nyc/27T?s=y",
+    "urls": [
+      "https://go.vansh.nyc/27T?s=y"
+    ]
+  },
   "synopsys::analysis and design intern simulation": {
     "company": "Synopsys",
     "notified_at": "2026-12-17T22:40:19.042006+00:00",
@@ -18317,15 +18453,13 @@
   },
   "synopsys::dme intern": {
     "company": "Synopsys",
-    "notified_at": "2026-12-09T04:34:02.226434+00:00",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
     "sources": [
-      "SimplifyJobs/Summer2027-Internships",
-      "vanshb03/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships"
     ],
     "title": "DME Intern",
     "url": "https://synopsys.avature.net/careers/JobDetail/19985",
     "urls": [
-      "https://go.vansh.nyc/1Vx?s=y",
       "https://synopsys.avature.net/careers/JobDetail/19985"
     ]
   },
@@ -18588,16 +18722,16 @@
       "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160"
     ]
   },
-  "tdwilliamson::engineering intern": {
-    "company": "T.D. Williamson",
-    "notified_at": "2026-11-23T02:16:22.551600+00:00",
+  "tdsynnex::ai intern pioneer": {
+    "company": "TD Synnex",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
     "sources": [
       "vanshb03/Summer2027-Internships"
     ],
-    "title": "Engineering Intern",
-    "url": "https://go.vansh.nyc/1Gy?s=y",
+    "title": "AI Pioneer Intern",
+    "url": "https://go.vansh.nyc/27S?s=y",
     "urls": [
-      "https://go.vansh.nyc/1Gy?s=y"
+      "https://go.vansh.nyc/27S?s=y"
     ]
   },
   "teconnectivity::intern management product": {
@@ -19209,6 +19343,18 @@
     "url": "https://go.vansh.nyc/27m?s=y",
     "urls": [
       "https://go.vansh.nyc/27m?s=y"
+    ]
+  },
+  "tmobile::cybersecurity engineer intern": {
+    "company": "T-Mobile",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "CyberSecurity Engineer Intern",
+    "url": "https://go.vansh.nyc/27G?s=y",
+    "urls": [
+      "https://go.vansh.nyc/27G?s=y"
     ]
   },
   "tmobile::database engineering intern platform reliability site sre": {
@@ -20754,6 +20900,18 @@
     "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
     "urls": [
       "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
+    ]
+  },
+  "wps::applications integration intern": {
+    "company": "WPS",
+    "notified_at": "2026-12-23T02:44:11.477864+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Applications Integration Intern",
+    "url": "https://go.vansh.nyc/27L?s=y",
+    "urls": [
+      "https://go.vansh.nyc/27L?s=y"
     ]
   },
   "xonaspace::engineering intern productivity software": {
