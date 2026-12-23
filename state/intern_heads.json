@@ -1,18 +1,18 @@
 {
   "applyguy": {
-    "etag": "\"3cbc758f03e3bbbde4e721387779bef5bac7cee7\"",
-    "sha": "3cbc758f03e3bbbde4e721387779bef5bac7cee7"
+    "etag": "\"fc2d986b1fcabf99dde2035fdf6088c1e7094652\"",
+    "sha": "fc2d986b1fcabf99dde2035fdf6088c1e7094652"
   },
   "simplify": {
-    "etag": "\"40561f0c6802ccd91bebb896909a861b0bd44e66\"",
-    "sha": "40561f0c6802ccd91bebb896909a861b0bd44e66"
+    "etag": "\"341485fc10e19d4f8e8ce126a861a1f138582b5d\"",
+    "sha": "341485fc10e19d4f8e8ce126a861a1f138582b5d"
   },
   "speedyapply": {
     "etag": "\"7b443681f34241d368a6e492e258304f7f6b57c0\"",
     "sha": "7b443681f34241d368a6e492e258304f7f6b57c0"
   },
   "vansh": {
-    "etag": "\"675f90917acb6105d8daf48ff4ca6cdd41724911\"",
-    "sha": "675f90917acb6105d8daf48ff4ca6cdd41724911"
+    "etag": "\"0e460cd13e422d704ace85d1956e1b24dda92ca6\"",
+    "sha": "0e460cd13e422d704ace85d1956e1b24dda92ca6"
   }
 }
