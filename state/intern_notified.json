@@ -4005,6 +4005,18 @@
       "https://go.vansh.nyc/2b7?s=y"
     ]
   },
+  "clear::engineering intern": {
+    "company": "CLEAR",
+    "notified_at": "2026-12-27T16:48:29.342808+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Engineering Intern",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+    "urls": [
+      "https://job-boards.greenhouse.io/clear/jobs/8501848"
+    ]
+  },
   "clearinghouse::access and identity intern management": {
     "company": "The Clearing House",
     "notified_at": "2026-12-11T17:42:11.893261+00:00",
@@ -6633,18 +6645,6 @@
       "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742"
     ]
   },
-  "genentech::community informatics intern program": {
-    "company": "Genentech",
-    "notified_at": "2026-11-27T14:43:06.409564+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Community College Program Intern, Informatics",
-    "url": "https://go.vansh.nyc/1Li?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Li?s=y"
-    ]
-  },
   "genentech::intern multiple teams": {
     "company": "Genentech",
     "notified_at": "2026-12-24T02:51:43.850065+00:00",
@@ -7001,18 +7001,6 @@
     "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101",
     "urls": [
       "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101"
-    ]
-  },
-  "globalfoundries::ai development enabled intern pdk": {
-    "company": "GlobalFoundries",
-    "notified_at": "2026-11-27T14:43:06.409564+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "AI-Enabled PDK Development Intern",
-    "url": "https://go.vansh.nyc/1Lh?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Lh?s=y"
     ]
   },
   "globalfoundries::business engineer engineering intern products tapeout": {
@@ -7562,18 +7550,6 @@
     "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159",
     "urls": [
       "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159"
-    ]
-  },
-  "highmarkhealth::cybersecurity engineer intern network undergraduate": {
-    "company": "Highmark Health",
-    "notified_at": "2026-11-27T14:43:06.409564+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Network Cybersecurity Engineer Undergraduate Intern",
-    "url": "https://go.vansh.nyc/1Lg?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Lg?s=y"
     ]
   },
   "hivefinancial::internship software": {
@@ -10670,16 +10646,14 @@
   },
   "mantech::c developer intern": {
     "company": "ManTech",
-    "notified_at": "2026-12-22T02:48:48.571639+00:00",
+    "notified_at": "2026-12-27T16:48:29.342808+00:00",
     "sources": [
-      "SimplifyJobs/Summer2027-Internships",
-      "vanshb03/Summer2027-Internships"
+      "SimplifyJobs/Summer2027-Internships"
     ],
-    "title": "C/C++ Developer Intern",
-    "url": "https://mantech.avature.net/en_US/careers/JobDetail/67703",
+    "title": "C++ Developer Intern",
+    "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
     "urls": [
-      "https://go.vansh.nyc/27c?s=y",
-      "https://mantech.avature.net/en_US/careers/JobDetail/67703"
+      "https://mantech.avature.net/en_US/careers/JobDetail/67268"
     ]
   },
   "manulife::co engineering op operations security software spring": {
@@ -16301,18 +16275,6 @@
       "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094"
     ]
   },
-  "siemens::agentic analytics data intern": {
-    "company": "Siemens",
-    "notified_at": "2026-11-27T14:43:06.409564+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Agentic Analytics & Data Intern",
-    "url": "https://go.vansh.nyc/1Ll?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Ll?s=y"
-    ]
-  },
   "siemens::ai developer intern software t": {
     "company": "Siemens",
     "notified_at": "2026-12-25T17:06:03.844847+00:00",
@@ -16461,18 +16423,6 @@
     "urls": [
       "https://go.vansh.nyc/29k?s=y",
       "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917"
-    ]
-  },
-  "siemens::engineer intern software": {
-    "company": "Siemens",
-    "notified_at": "2026-11-27T14:43:06.409564+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1Lk?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Lk?s=y"
     ]
   },
   "siemensdigitalsoftware::ai development intern program software strategic student": {
@@ -19775,18 +19725,6 @@
     "url": "https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252",
     "urls": [
       "https://veradigm.wd12.myworkdayjobs.com/vr/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252"
-    ]
-  },
-  "vertexpharmaceuticals::ai and digital intern pathology validation": {
-    "company": "Vertex Pharmaceuticals",
-    "notified_at": "2026-11-27T14:43:06.409564+00:00",
-    "sources": [
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Digital Pathology and AI Validation Intern \ud83d\udec2",
-    "url": "https://go.vansh.nyc/1Lj?s=y",
-    "urls": [
-      "https://go.vansh.nyc/1Lj?s=y"
     ]
   },
   "vertiv::engineering intern placement software student": {
