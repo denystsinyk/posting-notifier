@@ -109,6 +109,18 @@
       "https://go.vansh.nyc/26J?s=y"
     ]
   },
+  "acs::engineer intern software": {
+    "company": "ACS Technologies",
+    "notified_at": "2026-12-27T02:44:53.643951+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2b1?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2b1?s=y"
+    ]
+  },
   "activisionblizzard::engineering intern reliability site": {
     "company": "Activision Blizzard",
     "notified_at": "2026-12-01T00:15:24.638210+00:00",
@@ -183,6 +195,18 @@
     "urls": [
       "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
       "https://go.vansh.nyc/1XW?s=y"
+    ]
+  },
+  "advancedassemblyproducts::ai automation engineer intern": {
+    "company": "Advanced Assembly Products",
+    "notified_at": "2026-12-27T02:44:53.643951+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "AI & Automation Engineer Intern",
+    "url": "https://go.vansh.nyc/2b0?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2b0?s=y"
     ]
   },
   "aero::cloud engineer intern reliability site solutions": {
@@ -6096,6 +6120,18 @@
     "urls": [
       "https://firstpremier.wd503.myworkdayjobs.com/en-US/equest/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557",
       "https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1"
+    ]
+  },
+  "fishbeck::ai and data intern learning machine science": {
+    "company": "Fishbeck",
+    "notified_at": "2026-12-27T02:44:53.643951+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Data Science and AI/Machine Learning Intern",
+    "url": "https://go.vansh.nyc/2aZ?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2aZ?s=y"
     ]
   },
   "footlocker::automation genai intern": {
@@ -20028,11 +20064,13 @@
     "company": "Ventrilo.ai",
     "notified_at": "2026-12-25T22:03:13.885132+00:00",
     "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
+      "speedyapply/2027-SWE-College-Jobs",
+      "vanshb03/Summer2027-Internships"
     ],
     "title": "Software Engineer Intern",
     "url": "https://ventrilo.rippling-ats.com/job/690576",
     "urls": [
+      "https://go.vansh.nyc/2b2?s=y",
       "https://ventrilo.rippling-ats.com/job/690576"
     ]
   },
