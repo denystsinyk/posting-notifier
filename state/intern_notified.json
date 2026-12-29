@@ -7242,6 +7242,18 @@
       "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101"
     ]
   },
+  "globalfoundries::cpu design engineer engineering intern ip": {
+    "company": "GlobalFoundries",
+    "notified_at": "2026-12-29T18:14:54.645204+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Design Engineer Intern, CPU IP Engineering",
+    "url": "https://go.vansh.nyc/2cv?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2cv?s=y"
+    ]
+  },
   "globalfoundries::engineering intern systems": {
     "company": "GlobalFoundries",
     "notified_at": "2026-12-04T09:07:01.685365+00:00",
@@ -9358,6 +9370,20 @@
       "https://jabil.wd5.myworkdayjobs.com/jabil_careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637"
     ]
   },
+  "jackhenry::ai engineer intern platform support": {
+    "company": "Jack Henry",
+    "notified_at": "2026-12-29T18:14:54.645204+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships",
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "AI Platform Support Engineer Intern",
+    "url": "https://jackhenry.avature.net/careers/JobDetail/17712",
+    "urls": [
+      "https://go.vansh.nyc/2cp?s=y",
+      "https://jackhenry.avature.net/careers/JobDetail/17712"
+    ]
+  },
   "javelinglobalcommodities::engineering intern software": {
     "company": "Javelin Global Commodities",
     "notified_at": "2026-12-09T18:43:00.545484+00:00",
@@ -11018,6 +11044,18 @@
     "url": "https://go.vansh.nyc/28r?s=y",
     "urls": [
       "https://go.vansh.nyc/28r?s=y"
+    ]
+  },
+  "magmaspace::embedded engineering intern software": {
+    "company": "Magma Space",
+    "notified_at": "2026-12-29T18:14:54.645204+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Embedded Software Engineering Intern",
+    "url": "https://go.vansh.nyc/2co?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2co?s=y"
     ]
   },
   "magna::engineering intern software": {
@@ -13283,6 +13321,42 @@
     "urls": [
       "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876",
       "https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878"
+    ]
+  },
+  "omers::co engineer op software": {
+    "company": "OMERS",
+    "notified_at": "2026-12-29T18:14:54.645204+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Co-op",
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655",
+    "urls": [
+      "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655"
+    ]
+  },
+  "omers::developer intern stack": {
+    "company": "OMERS",
+    "notified_at": "2026-12-29T18:14:54.645204+00:00",
+    "sources": [
+      "SimplifyJobs/Summer2027-Internships"
+    ],
+    "title": "Full-Stack Developer Intern",
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654",
+    "urls": [
+      "https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654"
+    ]
+  },
+  "operators::developer digital intern systems technology": {
+    "company": "Co-operators",
+    "notified_at": "2026-12-29T18:14:54.645204+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Systems Developer Intern, Digital Technology",
+    "url": "https://go.vansh.nyc/2cs?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2cs?s=y"
     ]
   },
   "opusclip::intern manager product": {
@@ -19728,20 +19802,6 @@
       "https://go.vansh.nyc/1WP?s=y"
     ]
   },
-  "ttm::engineer intern software": {
-    "company": "TTM Technologies",
-    "notified_at": "2026-11-29T11:33:28.908913+00:00",
-    "sources": [
-      "SimplifyJobs/Summer2027-Internships",
-      "vanshb03/Summer2027-Internships"
-    ],
-    "title": "Software Engineer Intern",
-    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253",
-    "urls": [
-      "https://go.vansh.nyc/1M5?s=y",
-      "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253"
-    ]
-  },
   "tuxcare::c developer intern work": {
     "company": "TuxCare",
     "notified_at": "2026-11-30T11:08:16.047564+00:00",
@@ -20940,6 +21000,30 @@
       "https://www.workato.com/careers?gh_jid=8968192002#open-roles"
     ]
   },
+  "wovenbytoyota::embedded engineer intern software": {
+    "company": "Woven by Toyota",
+    "notified_at": "2026-12-29T18:14:54.645204+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern, Embedded",
+    "url": "https://go.vansh.nyc/2cr?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2cr?s=y"
+    ]
+  },
+  "wovenbytoyota::embedded engineer internship software": {
+    "company": "Woven by Toyota",
+    "notified_at": "2026-12-29T18:14:54.645204+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Software Engineer, Embedded (Internship)",
+    "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02",
+    "urls": [
+      "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02"
+    ]
+  },
   "wovenbytoyota::engineer fusion internship learning machine pose sensor vehicle": {
     "company": "Woven by Toyota",
     "notified_at": "2026-12-08T07:01:12.147011+00:00",
@@ -20950,6 +21034,30 @@
     "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
     "urls": [
       "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
+    ]
+  },
+  "wovenbytoyota::engineer intern software tooling": {
+    "company": "Woven by Toyota",
+    "notified_at": "2026-12-29T18:14:54.645204+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Software Engineer Intern, Tooling",
+    "url": "https://go.vansh.nyc/2cq?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2cq?s=y"
+    ]
+  },
+  "wovenbytoyota::engineer internship software tooling": {
+    "company": "Woven by Toyota",
+    "notified_at": "2026-12-29T18:14:54.645204+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "Software Engineer, Tooling (Internship)",
+    "url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296",
+    "urls": [
+      "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296"
     ]
   },
   "wps::applications integration intern": {
