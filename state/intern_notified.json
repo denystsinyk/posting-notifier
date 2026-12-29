@@ -4458,11 +4458,13 @@
     "company": "Cologix",
     "notified_at": "2026-12-29T02:46:18.317286+00:00",
     "sources": [
+      "ApplyGuy/2027-Internships",
       "SimplifyJobs/Summer2027-Internships"
     ],
     "title": "Data Center AI and Software Development Intern",
     "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply",
     "urls": [
+      "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
       "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply"
     ]
   },
@@ -13631,32 +13633,6 @@
       "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49634",
       "https://go.vansh.nyc/2ci?s=y",
       "https://go.vansh.nyc/2cj?s=y"
-    ]
-  },
-  "paypal::engineer intern mobile": {
-    "company": "\ud83d\udd25 PayPal",
-    "notified_at": "2026-11-29T02:50:45.695701+00:00",
-    "sources": [
-      "ApplyGuy/2027-Internships",
-      "SimplifyJobs/Summer2027-Internships"
-    ],
-    "title": "Mobile Engineer Intern",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583",
-    "urls": [
-      "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583"
-    ]
-  },
-  "paypal::engineer intern software": {
-    "company": "\ud83d\udd25 PayPal",
-    "notified_at": "2026-11-29T02:50:45.695701+00:00",
-    "sources": [
-      "ApplyGuy/2027-Internships",
-      "SimplifyJobs/Summer2027-Internships"
-    ],
-    "title": "Software Engineer Intern",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
-    "urls": [
-      "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586"
     ]
   },
   "pclconstruction::ai developer intern student": {
