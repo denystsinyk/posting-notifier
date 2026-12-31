@@ -2119,6 +2119,18 @@
       "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712"
     ]
   },
+  "baird::analytics data finance intern": {
+    "company": "Baird",
+    "notified_at": "2026-12-31T08:21:12.389133+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Finance Data & Analytics Intern",
+    "url": "https://go.vansh.nyc/2dK?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2dK?s=y"
+    ]
+  },
   "bakerhughes::developer intern software": {
     "company": "Baker Hughes",
     "notified_at": "2026-12-15T16:56:25.590314+00:00",
@@ -2485,6 +2497,18 @@
     "url": "https://go.vansh.nyc/2bq?s=y",
     "urls": [
       "https://go.vansh.nyc/2bq?s=y"
+    ]
+  },
+  "bloombergindustry::ai enablement engineer intern": {
+    "company": "Bloomberg Industry Group",
+    "notified_at": "2026-12-31T08:21:12.389133+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Engineer Intern, AI Enablement",
+    "url": "https://go.vansh.nyc/2dI?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2dI?s=y"
     ]
   },
   "bloomenergy::engineering intern mlops ms phd software": {
@@ -11094,6 +11118,18 @@
       "https://go.vansh.nyc/24i?s=y"
     ]
   },
+  "marvell::ai enablement intern legal": {
+    "company": "Marvell",
+    "notified_at": "2026-12-31T08:21:12.389133+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Legal AI Enablement Intern",
+    "url": "https://go.vansh.nyc/2dM?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2dM?s=y"
+    ]
+  },
   "marvell::and intern sta synthesis": {
     "company": "Marvell",
     "notified_at": "2026-12-08T07:01:12.147011+00:00",
@@ -12887,6 +12923,30 @@
     "url": "https://dukeenergy.wd1.myworkdayjobs.com/nosearch/job/Charlotte-NC/Associate-Product-Analyst---Intern-Co-op-Conversion-2027--Hester-_R42735",
     "urls": [
       "https://dukeenergy.wd1.myworkdayjobs.com/nosearch/job/Charlotte-NC/Associate-Product-Analyst---Intern-Co-op-Conversion-2027--Hester-_R42735"
+    ]
+  },
+  "nuro::embedded engineer intern software": {
+    "company": "Nuro",
+    "notified_at": "2026-12-31T08:21:12.389133+00:00",
+    "sources": [
+      "vanshb03/Summer2027-Internships"
+    ],
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2dL?s=y",
+    "urls": [
+      "https://go.vansh.nyc/2dL?s=y"
+    ]
+  },
+  "nuro::embedded engineer intern software summer": {
+    "company": "Nuro",
+    "notified_at": "2026-12-31T08:21:12.389133+00:00",
+    "sources": [
+      "ApplyGuy/2027-Internships"
+    ],
+    "title": "2027 Summer Intern, Embedded Software Engineer",
+    "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+    "urls": [
+      "https://nuro.ai/careersitem?gh_jid=8470421"
     ]
   },
   "nvidia::accounting ai engineer intern solution treasury": {
